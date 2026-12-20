@@ -1,0 +1,4 @@
+PASS eta=0: 7 vertices (printed 7), 2 with t in {0,1}
+PASS eta=1/20: 64 vertices (printed 64), 10 with t in {0,1}
+PASS eta=1/4: 64 vertices (printed 64), 10 with t in {0,1}
+RESULT: PASS

@@ -1,0 +1,48 @@
+[ok] number of envelope lines of A: computed 10 ; text 10
+[ok] number of envelope lines of H: computed 11 ; text 11
+[ok] number of envelope lines of AH: computed 12 ; text 12
+[ok] distinct priors from all endpoints: computed 23 ; text 23
+[ok] interior crossings of the standalone envelopes: computed [Fraction(747386750, 1496004067)] ; text [Fraction(747386750, 1496004067)]
+[ok] number of nodes: computed 24 ; text 24
+[ok] gains nonnegative at all nodes
+[ok] gain over A: zero at p0 and p2 (both nodes), positive strictly between, zero outside
+[ok] gain over the better standalone: positive exactly on (p1,p2)
+[ok] argmax of the gain: computed 8614147/18402632 ; text 8614147/18402632
+[ok] max gain: computed 444615608777463/57508225000000000 ; text 444615608777463/57508225000000000
+[ok] L first optimal at pi=0.4387
+[ok]   after +L plain pilot is optimal
+[ok]   after -L public pilot is optimal
+[ok] L first optimal at pi=0.4666
+[ok]   after +L plain pilot is optimal
+[ok]   after -L public pilot is optimal
+[ok] L first optimal at pi=0.4945
+[ok]   after +L plain pilot is optimal
+[ok]   after -L public pilot is optimal
+[ok] posterior after +L and plain B at 133/288: computed 1/2 ; text 1/2
+[ok] 133/288 lies in (p1,p2)
+[ok] A: equal-prior value: computed 0.252376112000 ; text 0.252376112000
+[ok] A: least favorable prior: computed 0.463724444689 ; text 0.463724000000
+[ok] A: minimum regret: computed 0.767357171373 ; text 0.767357171000
+[ok] A: B: computed (Fraction(1, 1), Fraction(1, 1)) ; text (Fraction(1, 1), Fraction(1, 1))
+[ok] H: equal-prior value: computed 0.252179221280 ; text 0.252179221000
+[ok] H: least favorable prior: computed 0.468093205363 ; text 0.468093000000
+[ok] H: minimum regret: computed 0.749903068547 ; text 0.749903069000
+[ok] H: B: computed (Fraction(1, 1), Fraction(1, 1)) ; text (Fraction(1, 1), Fraction(1, 1))
+[ok] AH: equal-prior value: computed 0.253404518720 ; text 0.253404519000
+[ok] AH: least favorable prior: computed 0.501506538215 ; text 0.501507000000
+[ok] AH: minimum regret: computed 0.746804356907 ; text 0.746804357000
+[ok] AH: B: computed (Fraction(1, 1), Fraction(1, 1)) ; text (Fraction(1, 1), Fraction(1, 1))
+[ok] H least favorable prior = argmax of joint advantage: computed 8614147/18402632 ; text 8614147/18402632
+[ok] AH least favorable prior = p2: computed 178303605/355535953 ; text 178303605/355535953
+AH active at p2: [('0.32272756160', '0.18408147584'), ('-0.01961536000', '0.52436758400')]
+[ok] AH active returns: computed [(Fraction(100852363, 312500000), Fraction(143813653, 781250000)), (Fraction(-30649, 1562500), Fraction(16386487, 31250000))] ; text [(Fraction(100852363, 312500000), Fraction(143813653, 781250000)), (Fraction(-30649, 1562500), Fraction(16386487, 31250000))]
+[ok] AH weight on the diagnostic-first plan: computed 283324450/355535953 ; text 283324450/355535953
+[ok] intersection of the two returns: computed 178303605/355535953 ; text 178303605/355535953
+[ok] AH exact regret: computed 1659473742108281/2222099706250000 ; text 1659473742108281/2222099706250000
+[ok] AH lottery equalizes the two regrets
+[ok] AH: the left plan is optimal with L first at p2-
+[ok] AH: the right plan is plain pilot first (A's P-start line)
+[ok] H pilot-first public rule by world: computed (Fraction(548871, 2500000), Fraction(890031383, 3125000000)) ; text (Fraction(548871, 2500000), Fraction(890031383, 3125000000))
+[ok] 4/9 inside (p1,p2), 4/7 outside
+45 checks
+RESULT: PASS

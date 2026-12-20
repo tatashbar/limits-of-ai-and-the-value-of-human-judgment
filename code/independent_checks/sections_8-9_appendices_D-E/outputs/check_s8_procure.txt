@@ -1,0 +1,16 @@
+PASS eta=0 AH: first-action probabilities {"('L',)": np.float64(0.796894), "('P', 'plain')": np.float64(0.203106)}
+PASS eta=0 f=0.0: lottery regret 0.746804357 = lower envelope of printed lines 0.746804357
+PASS eta=0 f=0.001: lottery regret 0.747601251 = lower envelope of printed lines 0.747601251
+PASS eta=0 f=0.002: lottery regret 0.748068726 = lower envelope of printed lines 0.748068726
+PASS eta=0 f=0.004: lottery regret 0.748708836 = lower envelope of printed lines 0.748708835
+PASS eta=0 f=0.006: lottery regret 0.749348945 = lower envelope of printed lines 0.749348945
+PASS eta=0 f=0.01: lottery regret 0.749903069 = lower envelope of printed lines 0.749903069
+PASS eta=1/20 AH: first-action probabilities {"('P', 'plain')": np.float64(0.065936), "('P', 'public')": np.float64(0.471705), "('L',)": np.float64(0.462359)}
+PASS eta=1/20 f=0.0: lottery regret 0.777992950 = lower envelope of printed lines 0.777992950
+PASS eta=1/20 f=0.001: lottery regret 0.778455308 = lower envelope of printed lines 0.778455309
+PASS eta=1/20 f=0.002: lottery regret 0.778808968 = lower envelope of printed lines 0.778808968
+PASS eta=1/20 f=0.004: lottery regret 0.779431397 = lower envelope of printed lines 0.779431397
+PASS eta=1/20 f=0.006: lottery regret 0.779922626 = lower envelope of printed lines 0.779922626
+PASS eta=1/20 f=0.01: lottery regret 0.779922626 = lower envelope of printed lines 0.779922626
+PASS eta=1/4 H: first-action probabilities {"('Da',)": np.float64(0.124512), "('P', 'public')": np.float64(0.875488)}
+RESULT: PASS

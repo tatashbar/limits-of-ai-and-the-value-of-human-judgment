@@ -1,0 +1,21 @@
+ok   f=17/100: minimizing prior .547785154 0.547785154
+ok   f=17/100: value .824517475-f 
+     first-action values: [('Q0+', 0.654517), ('Q1+', 0.652683), ('S', 0.60341), ('Q0-', 0.58045), ('Q1-', 0.563686), ('U-', 0.425261), ('U+', 0.398095)]
+ok   f=17/100: Q0+ best first action 
+ok   f=17/100: best different initial action is Q1+ 
+ok   f=17/100: lower by more than .0018 0.001835
+ok   f=17/100: immediate filing worse 
+ok   f=17/100: H fair mixture of Q0+ and Q1+ guarantees .8236-f [0.6536, 0.6536]
+ok   f=17/100: no standalone exceeds it at t=1/2 
+ok   f=1/5: minimizing prior .547785154 0.547785154
+ok   f=1/5: value .824517475-f 
+     first-action values: [('Q0+', 0.624517), ('Q1+', 0.622683), ('S', 0.585032), ('Q0-', 0.55045), ('Q1-', 0.533686), ('U-', 0.395261), ('U+', 0.368095)]
+ok   f=1/5: Q0+ best first action 
+ok   f=1/5: best different initial action is Q1+ 
+ok   f=1/5: lower by more than .0018 0.001835
+ok   f=1/5: immediate filing worse 
+ok   f=1/5: H fair mixture of Q0+ and Q1+ guarantees .8236-f [0.6236, 0.6236]
+ok   f=1/5: no standalone exceeds it at t=1/2 
+
+16 comparisons, 0 failures
+RESULT: PASS

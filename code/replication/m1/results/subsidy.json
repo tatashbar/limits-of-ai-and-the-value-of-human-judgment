@@ -1,0 +1,38 @@
+[
+  {
+    "exclusion": "0",
+    "others": -2,
+    "path": "R1",
+    "poor": 1,
+    "second": "1/2",
+    "treasury": 1,
+    "welfare": 1
+  },
+  {
+    "exclusion": "1",
+    "others": -1,
+    "path": "R0",
+    "poor": -2,
+    "second": "-1",
+    "treasury": 3,
+    "welfare": -2
+  },
+  {
+    "exclusion": "2/3",
+    "others": -1,
+    "path": "F1",
+    "poor": -1,
+    "second": "-1/2",
+    "treasury": 2,
+    "welfare": -1
+  },
+  {
+    "exclusion": "0",
+    "others": -2,
+    "path": "F0",
+    "poor": 1,
+    "second": "1/2",
+    "treasury": 1,
+    "welfare": 1
+  }
+]

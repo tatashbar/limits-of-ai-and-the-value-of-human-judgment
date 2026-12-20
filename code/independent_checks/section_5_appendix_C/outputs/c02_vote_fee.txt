@@ -1,0 +1,115 @@
+[ok] free experiments: minimax loss = Delta(1-p)^m/2 for p in {1/3,1/2,9/10}, m=0..4 (pure plans and 2-mixtures)
+[ok] paid: bracket nonincreasing in k when d(1+p)>=1 (example) and <=0 throughout when d(1+p)<1
+[ok] perfect test strictly inferior iff D<|2pi-1| (pi=1/50)
+[ok] perfect test strictly inferior iff D<|2pi-1| (pi=1/10)
+[ok] perfect test strictly inferior iff D<|2pi-1| (pi=3/10)
+[ok] six sigma thresholds: computed [Fraction(-5, 28), Fraction(-3, 40), Fraction(1, 140), Fraction(1, 4), Fraction(8, 25), Fraction(61, 55)] ; text [Fraction(-5, 28), Fraction(-3, 40), Fraction(1, 140), Fraction(1, 4), Fraction(8, 25), Fraction(61, 55)]
+[ok] sigma>=None: approval probs: computed (Fraction(0, 1), Fraction(0, 1)) ; text (Fraction(0, 1), Fraction(0, 1))
+[ok] sigma>=None: TV of immediate laws: computed 3/100 ; text 3/100
+[ok] sigma>=None: retained: computed 153/6250 ; text 153/6250
+[ok] sigma>=None: field net: computed -2/25 ; text -2/25
+[ok] sigma>=None: one-date pilot value: computed -347/6250 ; text -347/6250
+[ok] sigma>=-5/28: approval probs: computed (Fraction(0, 1), Fraction(7, 10)) ; text (Fraction(0, 1), Fraction(7, 10))
+[ok] sigma>=-5/28: TV of immediate laws: computed 7/10 ; text 7/10
+[ok] sigma>=-5/28: retained: computed 29127/50000 ; text 29127/50000
+[ok] sigma>=-5/28: field net: computed -31/800 ; text -31/800
+[ok] sigma>=-5/28: one-date pilot value: computed 54379/100000 ; text 54379/100000
+[ok] sigma>=-3/40: approval probs: computed (Fraction(2, 5), Fraction(7, 10)) ; text (Fraction(2, 5), Fraction(7, 10))
+[ok] sigma>=-3/40: TV of immediate laws: computed 303/1000 ; text 303/1000
+[ok] sigma>=-3/40: retained: computed 31527/125000 ; text 31527/125000
+[ok] sigma>=-3/40: field net: computed -49/2000 ; text -49/2000
+[ok] sigma>=-3/40: one-date pilot value: computed 56929/250000 ; text 56929/250000
+[ok] sigma>=1/140: approval probs: computed (Fraction(3, 4), Fraction(7, 10)) ; text (Fraction(3, 4), Fraction(7, 10))
+[ok] sigma>=1/140: TV of immediate laws: computed 49/500 ; text 49/500
+[ok] sigma>=1/140: retained: computed 19623/250000 ; text 19623/250000
+[ok] sigma>=1/140: field net: computed -37/2000 ; text -37/2000
+[ok] sigma>=1/140: one-date pilot value: computed 7499/125000 ; text 7499/125000
+[ok] sigma>=1/4: approval probs: computed (Fraction(3, 4), Fraction(39, 50)) ; text (Fraction(3, 4), Fraction(39, 50))
+[ok] sigma>=1/4: TV of immediate laws: computed 81/2000 ; text 81/2000
+[ok] sigma>=1/4: retained: computed 8001/250000 ; text 8001/250000
+[ok] sigma>=1/4: field net: computed -43/2000 ; text -43/2000
+[ok] sigma>=1/4: one-date pilot value: computed 1313/125000 ; text 1313/125000
+[ok] sigma>=8/25: approval probs: computed (Fraction(1, 1), Fraction(39, 50)) ; text (Fraction(1, 1), Fraction(39, 50))
+[ok] sigma>=8/25: TV of immediate laws: computed 11/50 ; text 11/50
+[ok] sigma>=8/25: retained: computed 40971/250000 ; text 40971/250000
+[ok] sigma>=8/25: field net: computed -137/4000 ; text -137/4000
+[ok] sigma>=8/25: one-date pilot value: computed 64817/500000 ; text 64817/500000
+[ok] sigma>=61/55: approval probs: computed (Fraction(1, 1), Fraction(1, 1)) ; text (Fraction(1, 1), Fraction(1, 1))
+[ok] sigma>=61/55: TV of immediate laws: computed 0 ; text 0
+[ok] sigma>=61/55: retained: computed 0 ; text 0
+[ok] sigma>=61/55: field net: computed -13/200 ; text -13/200
+[ok] sigma>=61/55: one-date pilot value: computed -13/200 ; text -13/200
+[ok] one-date diagnostic: computed 451/2500 ; text 451/2500
+[ok] one-date audit: computed 11/100 ; text 11/100
+[ok] pilot value and optimal welfare both fall strictly from [-3/40,1/140) to [1/140,1/4)
+[ok] universal approval, one date: diagnostic optimal
+two dates at universal approval: {'Da': '0.161184000', 'L': '0.180400000', 'P': '0.068914496'}
+[ok] two dates universal approval: L first: computed 451/2500 ; text 451/2500
+[ok] two dates universal approval: audit first: computed 5037/31250 ; text 5037/31250
+[ok] two dates universal approval: L first is optimal
+[ok] sponsored pilot: identical record law in both worlds
+[ok] plain approval probability at equal prior: computed 11/20 ; text 11/20
+[ok] Da(0, 0): a: computed 5037/31250 ; text 5037/31250
+[ok] Da(0, 0): b: computed 0 ; text 0
+[ok] Da(0, 0): gamma: computed 0 ; text 0
+[ok] Da(0, 1): a: computed 930129/5000000 ; text 930129/5000000
+[ok] Da(0, 1): b: computed 54207/1000000 ; text 54207/1000000
+[ok] Da(0, 1): gamma: computed 9/16 ; text 9/16
+[ok] Da(1, 0): a: computed 950143/5000000 ; text 950143/5000000
+[ok] Da(1, 0): b: computed 1469417/25000000 ; text 1469417/25000000
+[ok] Da(1, 0): gamma: computed 7/16 ; text 7/16
+[ok] Da(1, 1): a: computed 67147/312500 ; text 67147/312500
+[ok] Da(1, 1): b: computed 176537/1562500 ; text 176537/1562500
+[ok] Da(1, 1): gamma: computed 1 ; text 1
+[ok] L(0, 0): a: computed 451/2500 ; text 451/2500
+[ok] L(0, 0): b: computed 0 ; text 0
+[ok] L(0, 0): gamma: computed 0 ; text 0
+[ok] L(0, 1): a: computed 1361711/7812500 ; text 1361711/7812500
+[ok] L(0, 1): b: computed 3011477/78125000 ; text 3011477/78125000
+[ok] L(0, 1): gamma: computed 1/2 ; text 1/2
+[ok] L(1, 0): a: computed 1558703/7812500 ; text 1558703/7812500
+[ok] L(1, 0): b: computed 5847053/78125000 ; text 5847053/78125000
+[ok] L(1, 0): gamma: computed 1/2 ; text 1/2
+[ok] L(1, 1): a: computed 1511039/7812500 ; text 1511039/7812500
+[ok] L(1, 1): b: computed 885853/7812500 ; text 885853/7812500
+[ok] L(1, 1): gamma: computed 1 ; text 1
+[ok] PNone: a: computed 15004537/62500000 ; text 15004537/62500000
+[ok] PNone: b: computed 192299/1562500 ; text 192299/1562500
+[ok] PNone: gamma: computed 1 ; text 1
+[ok] every plan value is affine a+bd-gamma c at 12 random (d,c) points
+[ok] optimum = max(P, L10, L00) on 121 grid points of [0,1]x[0,.25] (full optimization)
+[ok] Da00 <= L00
+[ok] Da01 <= L10
+[ok] Da10 <= (7 L10 + L00)/8 with equal exposure
+[ok] Da11 <= P
+[ok] L01 <= L10
+[ok] L11 <= P
+[ok] fee of P vs L00: computed (Fraction(3729537, 62500000), Fraction(192299, 1562500)) ; text (Fraction(3729537, 62500000), Fraction(192299, 1562500))
+[ok] fee of L10 vs L00: computed (Fraction(74664, 1953125), Fraction(5847053, 39062500)) ; text (Fraction(74664, 1953125), Fraction(5847053, 39062500))
+[ok] P = L10 tie: computed (Fraction(2534913, 31250000), Fraction(3767897, 39062500)) ; text (Fraction(2534913, 31250000), Fraction(3767897, 39062500))
+[ok] intersection d: computed 2233815/2772208 ; text 2233815/2772208
+[ok] d=0.8158: band nonempty and L10 the unique optimal plan at its middle
+[ok] d=0.9000: band nonempty and L10 the unique optimal plan at its middle
+[ok] d=1.0000: band nonempty and L10 the unique optimal plan at its middle
+[ok] below d*: band empty
+[ok] break-even fee at d=.75: computed 9498507/62500000 ; text 9498507/62500000
+[ok] gain at d=1, c=.185: computed 227541/156250000 ; text 227541/156250000
+[ok] at d=1, c=.185 the optimum is L10
+[ok] off path: conditional gain of a pilot after a positive audit > 0
+[ok] base fee .08 < break-even
+[ok] public r=1: pilot-first: computed 2591903/15625000 ; text 2591903/15625000
+[ok] public r=1: optimum (L, .1804): computed 451/2500 ; text 451/2500
+[ok] public r=1: field return: computed 1/40 ; text 1/40
+[ok] public r=1: identical record laws
+[ok] private r=1 optimum: computed 1866709/6250000 ; text 1866709/6250000
+[ok] public .75 optimum: computed 0.358897819800 ; text 0.358898000000
+[ok] public .80 optimum: computed 0.252179221280 ; text 0.252179000000
+[ok] private value weakly increasing on a grid of r in [.5,1]
+[ok] private value at r=.5 equals plain a: computed 15773507/62500000 ; text 15773507/62500000
+[ok] introduction figure: optional perfect private reading: computed 0.298673440000 ; text 0.298673000000
+[ok] compulsory public at r=.7: computed 4439130477/12500000000 ; text 4439130477/12500000000
+[ok] rewrite value: computed 451/2500 ; text 451/2500
+[ok] fixed content must file R after either reading: computed -1/20 ; text -1/20
+[ok] withholding allowed, no rewrite: computed 163/2500 ; text 163/2500
+112 checks
+RESULT: PASS

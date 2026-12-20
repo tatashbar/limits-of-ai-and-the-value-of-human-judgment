@@ -1,0 +1,76 @@
+== Application table (sec:application) ==
+  [agree] plain menu at pi=4/5: optimal first action R ('R',)
+  [agree] returns of filing R (-1.000000000000, 1.000000000000)
+  [agree] plain menu at pi=1/5: optimal first action F ('F',)
+  [agree] returns of filing F (1.000000000000, -1.000000000000)
+  [agree] Plain pilot, .08: lower end: printed -.01962 | computed -30649/1562500 = -0.019615360000
+  [agree] Plain pilot, .08: upper end: printed .52437 | computed 16386487/31250000 = 0.524367584000
+     returns (J_-, J_+) = (-0.019615360000, 0.524367584000); ties with different vectors in tree: 4
+  [agree] plain optimum starts with the pilot ('P', 'plain')
+  [agree] Public pilot, .08: lower end: printed .21955 | computed 548871/2500000 = 0.219548400000
+  [agree] Public pilot, .08: upper end: printed .28481 | computed 890031383/3125000000 = 0.284810042560
+     returns (J_-, J_+) = (0.219548400000, 0.284810042560); ties with different vectors in tree: 4
+  [agree] public office optimum starts with the pilot ('P', 'public')
+  [agree] Diagnostic then route: lower end: printed .18408 | computed 143813653/781250000 = 0.184081475840
+  [agree] Diagnostic then route: upper end: printed .32273 | computed 100852363/312500000 = 0.322727561600
+     returns (J_-, J_+) = (0.322727561600, 0.184081475840); ties with different vectors in tree: 4
+  [agree] joint office starts with L ('L',)
+  [agree] joint J_- exact: printed .3227275616 | computed 100852363/312500000 = 0.322727561600
+  [agree] joint J_+ exact: printed .18408147584 | computed 143813653/781250000 = 0.184081475840
+  [agree] Only archive, .01 per draw: lower end: printed -.23225 | computed -929/4000 = -0.232250000000
+  [agree] Only archive, .01 per draw: upper end: printed .46500 | computed 93/200 = 0.465000000000
+     returns (J_-, J_+) = (-0.232250000000, 0.465000000000); ties with different vectors in tree: 2
+  [agree] Pilot prohibited (L and audit available): lower end: printed .18040 | computed 451/2500 = 0.180400000000
+  [agree] Pilot prohibited (L and audit available): upper end: printed .18040 | computed 451/2500 = 0.180400000000
+     returns (J_-, J_+) = (0.180400000000, 0.180400000000); ties with different vectors in tree: 4
+  [agree] Pilot prohibited (L only): lower end: printed .18040 | computed 451/2500 = 0.180400000000
+  [agree] Pilot prohibited (L only): upper end: printed .18040 | computed 451/2500 = 0.180400000000
+     returns (J_-, J_+) = (0.180400000000, 0.180400000000); ties with different vectors in tree: 4
+  [agree] abstention (O) gives (0,0) 
+== Costs of waiting ==
+  [agree] retention threshold: printed 748/871 | computed 748/871 = 0.858783008037
+  [agree] conditional gain at .96: printed 232/9375 | computed 232/9375 = 0.024746666667
+  [agree] at D'=0.857783 waiting loses stopping wait 0.209720421053 stop 0.209964912281
+  [agree] at D'=0.859783 waiting beats stopping wait 0.210209403509 stop 0.209964912281
+  [agree] d=1, c=.185 direct office: lower end: printed -.0416 | computed -1300393/31250000 = -0.041612576000
+  [agree] d=1, c=.185 direct office: upper end: printed .4053 | computed 63332047/156250000 = 0.405325100800
+     returns (J_-, J_+) = (0.405325100800, -0.041612576000); ties with different vectors in tree: 4
+  [agree] d=1,c=.185: L first, pilot only after a positive reading ('L',) ('P', 'plain') ('F',)
+  [agree] gain over skipping the pilot (Figure 2 note): printed .0014562624 | computed 227541/156250000 = 0.001456262400
+== Other limits ==
+  [agree] fair-coin diagnostic gives the same optimum as deleting it (5 priors) 
+  [agree] perfect diagnostic, equal prior: printed .91 | computed 91/100 = 0.910000000000
+  [agree] L-first plan returns (.91,.91) (0.910000000000, 0.910000000000)
+  [agree] informed values (1,1) 
+  [agree] regret 1-min V = 1-V(1/2) (V convex, >= .91 everywhere): printed .09 | computed 9/100 = 0.090000000000
+  [agree] zero fee, no expiration: one in both worlds (1.000000000000, 1.000000000000)
+  [agree] tau=1 informed value minus: printed 0 | computed 0 = 0.000000000000
+  [agree] tau=1 informed value plus: printed .0025 | computed 1/400 = 0.002500000000
+     informed first actions: ('O',) ('P', 'plain')
+  [agree] tau=1: maximin raw welfare is 0 (abstention attains it) 
+  [agree] tau=1 pilot plan returns (-.0515,.0025) (-0.051500000000, 0.002500000000)
+  [agree] V(kink) = 0 = pilot line at kink 
+  [agree] kink maximizes the regret gap (grid check) 0.002384259259
+  [agree] regret solution mixes abstention with a pilot (weight on pilot strictly between 0 and 1) weight 5/108 = 0.046296296296, regret 0.002384259259
+== Variation in receipts ==
+  [agree] R net minus (sec:stop): printed -.05 | computed -1/20 = -0.050000000000
+  [agree] R net plus (sec:stop): printed .05 | computed 1/20 = 0.050000000000
+  [agree] loss of the filing: printed .30 | computed 3/10 = 0.300000000000
+  [agree] new R minus: printed -.35 | computed -7/20 = -0.350000000000
+  [agree] new R plus: printed -.25 | computed -1/4 = -0.250000000000
+  [agree] new R below F and O in each economy 
+  [agree] V_2 with P=2 (two eligible reached): printed 0 | computed 0 = 0.000000000000
+== Lipschitz peer-effect paragraph ==
+  [agree] uniform, rho=1, v=0: every share in [0,1] is a solution (grid of 101) 
+  [agree] uniform, rho=1, v=1: only share 1 solves 
+  [agree] random piecewise-linear laws: |y1-y2| <= min{1, eps/(1-rho L)} (150 cases)
+== Uniqueness of the reported world returns (no value tie with different vectors on the optimal path) ==
+  [agree] plain: no tied node on the optimal path []
+  [agree] public: no tied node on the optimal path []
+  [agree] joint: no tied node on the optimal path []
+  [agree] archive: no tied node on the optimal path []
+  [agree] no pilot: no tied node on the optimal path []
+  [agree] d=1,c=.185: no tied node on the optimal path []
+
+59 comparisons, 0 failures
+RESULT: PASS

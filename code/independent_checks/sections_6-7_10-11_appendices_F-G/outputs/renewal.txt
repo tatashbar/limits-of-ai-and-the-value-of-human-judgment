@@ -1,0 +1,149 @@
+== Section 10.3 petition table ==
+ok   R,0 adoption: printed .80, computed 0.800000000000
+ok   R,0 Pr(P=3): printed .50, computed 0.500000000000
+ok   R,0 M: printed 1.30, computed 1.300000000000
+ok   R,0 Pr(P<3): printed .50, computed 0.500000000000
+ok   R,0 first gain: printed 10/117, computed 0.085470085470
+ok   R,1 adoption: printed .80, computed 0.800000000000
+ok   R,1 Pr(P=3): printed .45, computed 0.450000000000
+ok   R,1 M: printed 1.25, computed 1.250000000000
+ok   R,1 Pr(P<3): printed .55, computed 0.550000000000
+ok   R,1 first gain: printed 4/45, computed 0.088888888889
+ok   F,1 adoption: printed .15, computed 0.150000000000
+ok   F,1 Pr(P=3): printed .15, computed 0.150000000000
+ok   F,1 M: printed .30, computed 0.300000000000
+ok   F,1 Pr(P<3): printed .85, computed 0.850000000000
+ok   F,1 first gain: printed 10/27, computed 0.370370370370
+ok   F,0 adoption: printed .05, computed 0.050000000000
+ok   F,0 Pr(P=3): printed .05, computed 0.050000000000
+ok   F,0 M: printed .10, computed 0.100000000000
+ok   F,0 Pr(P<3): printed .95, computed 0.950000000000
+ok   F,0 first gain infeasible (>1): printed 1, computed 1.000000000000
+ok   R cause1 P=3 share .30+.40-r_1: printed .45, computed 0.450000000000
+== Theorem 28 example (Loss of evidence) ==
+ok   approval failure, linked, petition, cut: printed .12, computed 0.120000000000
+== Theorem 29: tracing price ==
+ok   c_trace at a=.5: printed 4.455, computed 4.455000000000
+ok   trace fixed point rbar=1 c=1/5: printed 1, computed 1.000000000000
+ok   trace fixed point rbar=1 c=4: printed 1, computed 1.000000000000
+ok   trace fixed point rbar=1 c=891/200: printed 1, computed 1.000000000000
+ok   trace fixed point rbar=1 c=5: printed 1, computed 1.000000000000
+ok   trace fixed point rbar=1/2 c=1/5: printed 1, computed 1.000000000000
+ok   trace fixed point rbar=1/2 c=4: printed 1, computed 1.000000000000
+ok   trace fixed point rbar=1/2 c=891/200: printed 1, computed 1.000000000000
+ok   trace fixed point rbar=1/2 c=5: printed 1, computed 1.000000000000
+== Section 10.5 renewal table (initial R, causes weighted 1/2) ==
+ok   Fixed elig: printed 1.000, computed 1.000000000000
+ok   Fixed oth: printed -25.500, computed -25.500000000000
+ok   Fixed tre: printed 23.500, computed 23.500000000000
+ok   Fixed net: printed .0000, computed 0.000000000000
+ok   Fixed paid: printed .5500, computed 0.550000000000
+ok   Fixed changes: printed 0, computed 0.000000000000
+ok   Slow elig: printed .581, computed 0.581395348837
+ok   Slow oth: printed -14.538, computed -14.538366901993
+ok   Slow tre: printed 13.378, computed 13.378172238372
+ok   Slow net: printed .0026, computed 0.002596034053
+ok   Slow paid: printed .3135, computed 0.313538205980
+ok   Slow changes: printed .0430, computed 0.043028446844
+ok   Fast elig: printed .270, computed 0.270270270270
+ok   Fast oth: printed -6.664, computed -6.664317516509
+ok   Fast tre: printed 6.123, computed 6.123388930492
+ok   Fast net: printed -.0004, computed -0.000388045476
+ok   Fast paid: printed .1437, computed 0.143747021581
+ok   Fast changes: printed .0739, computed 0.073892028048
+ok   Slow with tracing elig: printed 1.466, computed 1.466300777711
+ok   Slow with tracing oth: printed -20.076, computed -20.075619620205
+ok   Slow with tracing tre: printed 17.478, computed 17.478497810329
+ok   Slow with tracing net: printed .3355, computed 0.335479745545
+ok   Slow with tracing paid: printed .4377, computed 0.437698910828
+ok   Slow with tracing changes: printed .0782, computed 0.078233539716
+ok   Fast with tracing elig: printed 1.785, computed 1.785457887473
+ok   Fast with tracing oth: printed -16.262, computed -16.262260318482
+ok   Fast with tracing tre: printed 13.263, computed 13.262612096869
+ok   Fast with tracing net: printed .5713, computed 0.571267553333
+ok   Fast with tracing paid: printed .3588, computed 0.358818441753
+ok   Fast with tracing changes: printed .1343, computed 0.134349141906
+== Fast traced registry in Appendix F.4 ==
+ok   fast traced R cause 0: printed 8398/10175, computed 0.825356265356
+ok   fast traced R cause 1: printed 3148/9925, computed 0.317178841310
+== Section 10.6 extension of authority ==
+ok   break-even 2aD/(1-beta) at a=.5 (value 9): printed 9, computed 9.000000000000
+== Section 10.7 reporting speed ==
+ok   benefit d=0 .9(.38)(.30): printed .1026, computed 0.102600000000
+ok   benefit d=1: printed .09234, computed 0.092340000000
+ok   hazard at g=.38 d=0: printed .2584, computed 0.258400000000
+ok   no petition at d=1 (hazard 0): printed 0, computed 0.000000000000
+ok   welfare F cause1 g=.38 d=1 (no petition) equals 1: printed 1, computed 1.000000000000
+ok   welfare F cause1 g=.38 d=0 tracing: printed .83062, computed 0.830620858574
+ok   hazard R cause1 g=.75 d=0: printed .33, computed 0.330000000000
+ok   hazard R cause1 g=.75 d=1: printed .33, computed 0.330000000000
+ok   R cause1 g=.75 d=1 tracing: printed -.04901, computed -0.049012931217
+ok   R cause1 g=.75 d=0 tracing: printed .31718, computed 0.317178841310
+== Outage table (R, cause 1, g=.75, tracing) ==
+ok   masses nonnegative rho=0: printed 1, computed 1.000000000000
+ok   fresh rho=0: printed .374899, computed 0.374899211218
+ok   permanent rho=0: printed .331573, computed 0.331573474801
+ok   masses nonnegative rho=1/2: printed 1, computed 1.000000000000
+ok   fresh rho=1/2: printed .348048, computed 0.348047808765
+ok   permanent rho=1/2: printed .220609, computed 0.220609018568
+ok   masses nonnegative rho=1: printed 1, computed 1.000000000000
+ok   fresh rho=1: printed .317179, computed 0.317178841310
+ok   permanent rho=1: printed .109645, computed 0.109644562334
+== Proposition 10 and expiry table (initial R, cause 1, fast review with tracing, d=0) ==
+ok   K=1 net: printed .043367, computed 0.043367272561
+ok   K=1 paid: printed .194952, computed 0.194951991927
+ok   K=1 changes: printed .344037, computed 0.344036818444
+ok   K=4 net: printed .176057, computed 0.176057057418
+ok   K=4 paid: printed .210073, computed 0.210072803088
+ok   K=4 changes: printed .243231, computed 0.243231410702
+ok   K=12 net: printed .275252, computed 0.275251842392
+ok   K=12 paid: printed .221377, computed 0.221376654499
+ok   K=12 changes: printed .167872, computed 0.167872401296
+ok   permanent net: printed .317179, computed 0.317178841310
+ok   permanent paid: printed .226154, computed 0.226154492024
+ok   permanent changes: printed .136020, computed 0.136020151134
+ok   K=1 net, direct block chain: printed .043367, computed 0.043367272561
+ok   K=1 paid, direct block chain: printed .194952, computed 0.194951991927
+ok   K=1 changes, direct block chain: printed .344037, computed 0.344036818444
+ok   K=4 net, direct block chain: printed .176057, computed 0.176057057418
+ok   K=4 paid, direct block chain: printed .210073, computed 0.210072803088
+ok   K=4 changes, direct block chain: printed .243231, computed 0.243231410702
+ok   K=12 net, direct block chain: printed .275252, computed 0.275251842392
+ok   K=12 paid, direct block chain: printed .221377, computed 0.221376654499
+ok   K=12 changes, direct block chain: printed .167872, computed 0.167872401296
+== Proposition 10 long-run shares (formula check by renewal-reward simulation-free algebra) ==
+ok   long-run off-register share K=1 is in (0,1): printed 1, computed 1.000000000000
+ok   long-run off-register share K=4 is in (0,1): printed 1, computed 1.000000000000
+== Appendix F.6 expiry prices ==
+ok   A_0: printed 193/740, computed 0.260810810811
+ok   A_1: printed 1881/11180, computed 0.168246869410
+ok   price cause 0 K=1: printed 1.461284, computed 1.461283783784
+ok   price cause 0 K=4: printed 2.272581, computed 2.272580878378
+ok   price cause 0 K=12: printed 3.515540, computed 3.515540129665
+ok   price cause 0 permanent: printed 4.455, computed 4.455000000000
+ok   price cause 1 K=1: printed 1.086400, computed 1.086399821109
+ok   price cause 1 K=4: printed 1.999290, computed 1.999290469589
+ok   price cause 1 K=12: printed 3.397898, computed 3.397897569873
+ok   price cause 1 permanent: printed 4.455, computed 4.455000000000
+ok   c=1.2: cause0 traces, cause1 not: printed 1, computed 1.000000000000
+expiry fixed points checked
+== Appendix F.7 standing table ==
+ok   R,0 M: printed 1.30, computed 1.300000000000
+ok   R,0 G: printed .10, computed 0.100000000000
+ok   R,0 g=1/5 critical weight: printed 59/126, computed 0.468253968254
+ok   R,0 g=3/4 critical weight: printed 67/378, computed 0.177248677249
+ok   R,1 M: printed 1.25, computed 1.250000000000
+ok   R,1 G: printed 0, computed 0.000000000000
+ok   R,1 g=1/5 critical weight: printed 4/9, computed 0.444444444444
+ok   R,1 g=3/4 critical weight: printed 16/135, computed 0.118518518519
+ok   F,1 M: printed .30, computed 0.300000000000
+ok   F,1 G: printed .15, computed 0.150000000000
+ok   F,1 g=1/5 infeasible: printed 1, computed 1.000000000000
+ok   F,1 g=3/4 critical weight: printed 161/243, computed 0.662551440329
+ok   F,0 M: printed .10, computed 0.100000000000
+ok   F,0 G: printed .05, computed 0.050000000000
+ok   F,0 g=1/5 infeasible: printed 1, computed 1.000000000000
+ok   F,0 g=3/4 infeasible: printed 1, computed 1.000000000000
+
+169 comparisons, 0 failures
+RESULT: PASS

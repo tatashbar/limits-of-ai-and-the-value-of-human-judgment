@@ -1,0 +1,80 @@
+ok   intro gain if all 50 adopted right: got 50 want 50
+ok   intro loss: 25 right, 25 mistakes: got -25 want -25
+ok   incidence R1: got (1, -2, 1, Fraction(0, 1), 1, Fraction(1, 2)) want (1, -2, 1, 0, 1, Fraction(1, 2))
+ok   incidence R0: got (-2, -1, 3, Fraction(1, 1), -2, Fraction(-1, 1)) want (-2, -1, 3, 1, -2, -1)
+ok   incidence F1: got (-1, -1, 2, Fraction(2, 3), -1, Fraction(-1, 2)) want (-1, -1, 2, Fraction(2, 3), -1, Fraction(-1, 2))
+ok   incidence F0: got (1, -2, 1, Fraction(0, 1), 1, Fraction(1, 2)) want (1, -2, 1, 0, 1, Fraction(1, 2))
+ok   V_w = (w-1)(P-2) identity
+ok   calibration W lower: got -1/4 want -1/4
+ok   calibration W upper: got 1/2 want 1/2
+ok   calibration break-even x: got 1/3 want 1/3
+ok   calibration W at x=qa: got 1/8 want 1/8
+ok   calibration lower table: got (Fraction(25, 1), Fraction(50, 1), Fraction(25, 1), Fraction(0, 1)) want (25, 50, 25, 0)
+ok   calibration upper table: got (Fraction(50, 1), Fraction(25, 1), Fraction(0, 1), Fraction(25, 1)) want (50, 25, 0, 25)
+ok   tau: got 7/10 want 7/10
+ok   I: got (Fraction(3, 10), Fraction(1, 2)) want (Fraction(3, 10), Fraction(1, 2))
+ok   J: got (Fraction(0, 1), Fraction(13, 50)) want (Fraction(0, 1), Fraction(13, 50))
+ok   B: got (Fraction(9, 20), Fraction(11, 20)) want (Fraction(9, 20), Fraction(11, 20))
+ok   coarse interval: got (Fraction(-27, 100), Fraction(3, 5)) want (Fraction(-27, 100), Fraction(3, 5))
+ok   lower endpoint row: got (Fraction(9, 20), Fraction(7, 20), Fraction(1, 5), Fraction(13, 50)) want (Fraction(9, 20), Fraction(7, 20), Fraction(1, 5), Fraction(13, 50))
+ok   upper endpoint row: got (Fraction(11, 20), Fraction(1, 2), Fraction(9, 20), Fraction(1, 20)) want (Fraction(11, 20), Fraction(1, 2), Fraction(9, 20), Fraction(1, 20))
+ok   brute-force grid agrees with Theorem 1: got (Fraction(-27, 100), Fraction(3, 5)) want (Fraction(-27, 100), Fraction(3, 5))
+ok   table lower: got (Fraction(20, 1), Fraction(25, 1), Fraction(26, 1), Fraction(15, 1), Fraction(0, 1), Fraction(14, 1), Fraction(71, 100)) want (20, 25, 26, 15, 0, 14, Fraction(71, 100))
+ok   table upper: got (Fraction(45, 1), Fraction(10, 1), Fraction(5, 1), Fraction(5, 1), Fraction(0, 1), Fraction(35, 1), Fraction(3, 5)) want (45, 10, 5, 5, 0, 35, Fraction(3, 5))
+ok   table enriched -: got (Fraction(30, 1), Fraction(15, 1), Fraction(25, 1), Fraction(10, 1), Fraction(5, 1), Fraction(15, 1), Fraction(7, 10)) want (30, 15, 25, 10, 5, 15, Fraction(7, 10))
+ok   table enriched +: got (Fraction(30, 1), Fraction(20, 1), Fraction(20, 1), Fraction(10, 1), Fraction(0, 1), Fraction(20, 1), Fraction(7, 10)) want (30, 20, 20, 10, 0, 20, Fraction(7, 10))
+ok   enriched - W: got -1/20 want -1/20
+ok   enriched - feasible in coarse release: got True want True
+ok   enriched + W: got 1/20 want 1/20
+ok   enriched + feasible in coarse release: got True want True
+ok   enriched w range: got (Fraction(9, 20), Fraction(1, 2)) want (Fraction(9, 20), Fraction(1, 2))
+ok   R set: got (Fraction(1, 20), Fraction(13, 50)) want (Fraction(1, 20), Fraction(13, 50))
+ok   lines: got [(Fraction(-2, 5), 0), (Fraction(-1, 1), Fraction(2, 1)), (Fraction(-3, 2), Fraction(3, 1))] want [(Fraction(-2, 5), 0), (Fraction(-1, 1), 2), (Fraction(-3, 2), 3)]
+ok   r*: got 11/80 want 11/80
+ok   r*/b: got 11/32 want 11/32
+ok   b - r*: got 21/80 want 21/80
+ok   piecewise profile .65-5r / .55-4r / .25-2r on [.05,.26]
+ok   phi(1/20) vs brute force: got 2/5 want 2/5
+ok   phi(2/25) vs brute force: got 1/4 want 1/4
+ok   phi(1/10) vs brute force: got 3/20 want 3/20
+ok   phi(3/25) vs brute force: got 7/100 want 7/100
+ok   phi(11/80) vs brute force: got 0 want 0
+ok   phi(3/20) vs brute force: got -1/20 want -1/20
+ok   phi(1/5) vs brute force: got -3/20 want -3/20
+ok   phi(13/50) vs brute force: got -27/100 want -27/100
+ok   phi strictly decreasing and convex on grid
+ok   figure 1 point r=1/20: got (Fraction(469, 100), Fraction(0, 1)) want (Fraction(469, 100), 0)
+ok   figure 1 point r=1/10: got (Fraction(147, 50), Fraction(2, 1)) want (Fraction(147, 50), 2)
+ok   figure 1 point r=11/80: got (Fraction(189, 100), Fraction(7, 2)) want (Fraction(189, 100), Fraction(7, 2))
+ok   figure 1 point r=3/20: got (Fraction(77, 50), Fraction(4, 1)) want (Fraction(77, 50), 4)
+ok   figure 1 point r=13/50: got (Fraction(0, 1), Fraction(42, 5)) want (0, Fraction(42, 5))
+ok   verify .28 beneficial fallbacks: got (Fraction(7, 100), Fraction(3, 5)) want (Fraction(7, 100), Fraction(3, 5))
+ok   phi(.12): got 7/100 want 7/100
+ok   measure r=.12 exactly: got (Fraction(7, 100), Fraction(23, 50)) want (Fraction(7, 100), Fraction(23, 50))
+ok   residual-width paragraph is algebra (checked in report)
+ok   W_R = .45 - 2r: got 1/20 want 1/20
+ok   success threshold: got 7/16 want 7/16
+ok   s in - and +: got (Fraction(3, 8), Fraction(1, 2)) want (Fraction(3, 8), Fraction(1, 2))
+ok   audit gross value (general formula): got 3/25 want 3/25
+ok   audit gross value (symmetric formula): got 3/25 want 3/25
+ok   audit value by direct Bayes: got 3/25 want 3/25
+ok   posterior after success: got 4/7 want 4/7
+ok   posterior after failure: got 4/9 want 4/9
+ok   predictive success rate, 16 s-7 = 2 pi - 1, net audit value formula (200 random priors)
+ok   opposite-filing interval: got (Fraction(3, 7), Fraction(5, 9)) want (Fraction(3, 7), Fraction(5, 9))
+ok   strict purchase interval: got (Fraction(7, 16), Fraction(123, 224)) want (Fraction(7, 16), Fraction(123, 224))
+ok   drop both political inequalities: got (Fraction(-17, 20), Fraction(3, 5)) want (Fraction(-17, 20), Fraction(3, 5))
+ok   rational voting .70: got (Fraction(-37, 100), Fraction(3, 5)) want (Fraction(-37, 100), Fraction(3, 5))
+ok   main case: got (Fraction(-27, 100), Fraction(3, 5)) want (Fraction(-27, 100), Fraction(3, 5))
+ok   e=0: got (Fraction(-11, 50), Fraction(1, 2)) want (Fraction(-11, 50), Fraction(1, 2))
+ok   no timely reports: got (Fraction(-8, 25), Fraction(17, 20)) want (Fraction(-8, 25), Fraction(17, 20))
+ok   verify .28: got (Fraction(7, 100), Fraction(3, 5)) want (Fraction(7, 100), Fraction(3, 5))
+ok   perfect signal: got (Fraction(13, 20), Fraction(17, 20)) want (Fraction(13, 20), Fraction(17, 20))
+ok   complete veto: got (Fraction(-13, 20), Fraction(-1, 4)) want (Fraction(-13, 20), Fraction(-1, 4))
+ok   compulsory execution: got (Fraction(-1, 4), Fraction(7, 20)) want (Fraction(-1, 4), Fraction(7, 20))
+ok   exact a=.40, d=(.33,.07), f=(.12,.28): got (Fraction(3, 10), Fraction(3, 10)) want (Fraction(3, 10), Fraction(3, 10))
+ok   d1=.49 inconsistent: got None want None
+ok   posteriors .45/.75 and .05/.25: got (Fraction(3, 5), Fraction(1, 5)) want (Fraction(3, 5), Fraction(1, 5))
+ok   veto kept: offer earns .20: got 1/5 want 1/5
+ok   bypass vote: (G+L)q - L - c: got -1/4 want -1/4
+RESULT: PASS

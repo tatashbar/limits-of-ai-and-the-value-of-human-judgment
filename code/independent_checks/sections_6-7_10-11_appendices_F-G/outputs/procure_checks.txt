@@ -1,0 +1,149 @@
+== Section 11.2 table: floors, regrets and missed claims at f=.20 ==
+ok   fixed A floor: printed .465023, computed 0.465022846734
+ok   fixed A regret: printed .534977, computed 0.534977153266
+ok   fixed A equalized lottery net cause 0 = floor: printed 254527/547343, computed 0.465022846734
+ok   fixed A equalized lottery net cause 1 = floor: printed 254527/547343, computed 0.465022846734
+ok   fixed A miss if 0: printed .5837, computed 0.583721450717
+ok   fixed A miss if 1: printed .7696, computed 0.769643806534
+     t*=0.267488577 alpha=47343/547343 (0.086496) first actions stop / S
+ok   fixed H floor: printed .623600, computed 0.623600000000
+ok   fixed H regret: printed .376400, computed 0.376400000000
+ok   fixed H equalized lottery net cause 0 = floor: printed 1559/2500, computed 0.623600000000
+ok   fixed H equalized lottery net cause 1 = floor: printed 1559/2500, computed 0.623600000000
+ok   fixed H miss if 0: printed .4783, computed 0.478320000000
+ok   fixed H miss if 1: printed .8394, computed 0.839440000000
+     t*=0.500000000 alpha=1/2 (0.500000) first actions Q1+ / Q0+
+ok   fixed AH floor: printed .624517, computed 0.624517474948
+ok   fixed AH regret: printed .375483, computed 0.375482525052
+ok   fixed AH equalized lottery net cause 0 = floor: printed 1643236313/2631209500, computed 0.624517474948
+ok   fixed AH equalized lottery net cause 1 = floor: printed 1643236313/2631209500, computed 0.624517474948
+ok   fixed AH miss if 0: printed .4786, computed 0.478646914280
+ok   fixed AH miss if 1: printed .8399, computed 0.839914810736
+     t*=0.547785154 alpha=1000000/5262419 (0.190027) first actions Q0+ / Q0+
+ok   choice A floor: printed .676259, computed 0.676258810752
+ok   choice A regret: printed .323741, computed 0.323741189248
+ok   choice A equalized lottery net cause 0 = floor: printed 249145463692328953/368417327406250000, computed 0.676258810752
+ok   choice A equalized lottery net cause 1 = floor: printed 249145463692328953/368417327406250000, computed 0.676258810752
+ok   choice A miss if 0: printed .5521, computed 0.552135500972
+ok   choice A miss if 1: printed .8312, computed 0.831236509519
+     t*=0.415717966 alpha=29082259217/58946772385 (0.493365) first actions S / S
+ok   choice H floor: printed .630268, computed 0.630268362218
+ok   choice H regret: printed .369732, computed 0.369731637782
+ok   choice H equalized lottery net cause 0 = floor: printed 232474313467/368849727200, computed 0.630268362218
+ok   choice H equalized lottery net cause 1 = floor: printed 232474313467/368849727200, computed 0.630268362218
+ok   choice H miss if 0: printed .4922, computed 0.492152374106
+ok   choice H miss if 1: printed .8421, computed 0.842106940577
+     t*=0.616102775 alpha=3207453125/3688497272 (0.869583) first actions Q0+ / stop
+ok   choice AH floor: printed .676259, computed 0.676258810752
+ok   choice AH regret: printed .323741, computed 0.323741189248
+ok   choice AH equalized lottery net cause 0 = floor: printed 249145463692328953/368417327406250000, computed 0.676258810752
+ok   choice AH equalized lottery net cause 1 = floor: printed 249145463692328953/368417327406250000, computed 0.676258810752
+ok   choice AH miss if 0: printed .5521, computed 0.552135500972
+ok   choice AH miss if 1: printed .8312, computed 0.831236509519
+     t*=0.415717966 alpha=29082259217/58946772385 (0.493365) first actions S / S
+== Informed benchmark: endpoints earn one ==
+ok   fixed V(0): printed 1, computed 1.000000000000
+ok   fixed V(1): printed 1, computed 1.000000000000
+ok   choice V(0): printed 1, computed 1.000000000000
+ok   choice V(1): printed 1, computed 1.000000000000
+== One filing (fixed, AH): Q0+ first, screen after refusal with probability .190027 ==
+ok   AH fixed opens with Q0+ (both lines): printed 1, computed 1.000000000000
+     records where the two AH fixed lines differ: [('decl',)]
+       left: S  right: ('stop', 'R_fixed')
+ok   probability of a screen after refusal: printed .190027, computed 0.190026677845
+== A repeatable policy: missed claims at equal cause weights, .659281 -> .691686 ==
+ok   AH fixed minimax rule miss at equal weights: printed .659281, computed 0.659280862508
+ok   AH choice minimax rule miss at equal weights: printed .691686, computed 0.691686005246
+== No initial research: guarantee .455524 with weight 205277/1013172 on fixed F ==
+ok   weight on fixed F: printed 205277/1013172, computed 0.202608244207
+ok   guarantee: printed .455524, computed 0.455524037380
+ok   at the indifference prior no charter beats the mixture: printed 769207/1688620, computed 0.455524037380
+ok   fast traced R returns: printed 1, computed 1.000000000000
+== Theorem 30 proof table and thresholds ==
+ok   fixed: t_A: printed .267488577, computed 0.267488576633
+ok   fixed: v_A: printed .465022847, computed 0.465022846734
+ok   fixed: immediate F line present: printed 1, computed 1.000000000000
+ok   fixed: screen line present: printed 1, computed 1.000000000000
+ok   choice: t_A: printed .415717966, computed 0.415717965896
+ok   choice: v_A: printed .676258811, computed 0.676258810752
+ok   choice: first screen rule line: printed 1, computed 1.000000000000
+ok   choice: second screen rule line: printed 1, computed 1.000000000000
+     A fixed lines (Fraction(-1, 1), Fraction(1, 1)) (Fraction(30187, 50000), Fraction(12949, 31250)) | A choice lines (Fraction(1588374671, 2543750000), Fraction(1769479813, 2481250000)) (Fraction(84029009, 115625000), Fraction(800429, 1250000))
+ok   f* fixed: printed 10740564421501/15921917187500, computed 0.674577332304
+ok   f* fixed decimal: printed .674577, computed 0.674577332304
+ok   fixed step: price tested: printed 0, computed 0.000000000000
+ok   fixed step: excess: printed .382434, computed 0.382433664152
+     first service at this step: Q0+
+ok   fixed step: price tested: printed .382434, computed 0.382433664152
+ok   fixed step: excess: printed .135973, computed 0.135972866481
+     first service at this step: S
+ok   fixed step: price tested: printed .674577, computed 0.674577332304
+ok   fixed step: excess: printed 0, computed 0.000000000000
+     first service at this step: stop
+ok   f* choice: printed 62366371594431987/368417327406250000, computed 0.169281863135
+ok   f* choice decimal: printed .169282, computed 0.169281863135
+ok   choice step: price tested: printed 0, computed 0.000000000000
+ok   choice step: excess: printed .169282, computed 0.169281863135
+     first service at this step: Q0+
+ok   choice step: price tested: printed .169282, computed 0.169281863135
+ok   choice step: excess: printed 0, computed 0.000000000000
+     first service at this step: S
+ok   fixed: AH floor > A floor at f=0.673577 (expected >): printed 1, computed 1.000000000000
+ok   fixed: AH floor = A floor at f=0.674577 (expected =): printed 1, computed 1.000000000000
+ok   fixed: AH floor = A floor at f=0.675577 (expected =): printed 1, computed 1.000000000000
+ok   choice: AH floor > A floor at f=0.168282 (expected >): printed 1, computed 1.000000000000
+ok   choice: AH floor = A floor at f=0.169282 (expected =): printed 1, computed 1.000000000000
+ok   choice: AH floor = A floor at f=0.170282 (expected =): printed 1, computed 1.000000000000
+== .17 <= f <= .20 claims ==
+ok   f=17/100: AH fixed floor > best standalone lottery: printed 1, computed 1.000000000000
+ok   f=17/100: AH fixed opens with a targeted inquiry: printed 1, computed 1.000000000000
+ok   f=17/100: choice A attains joint guarantee: printed 1, computed 1.000000000000
+ok   f=9/50: AH fixed floor > best standalone lottery: printed 1, computed 1.000000000000
+ok   f=9/50: AH fixed opens with a targeted inquiry: printed 1, computed 1.000000000000
+ok   f=9/50: choice A attains joint guarantee: printed 1, computed 1.000000000000
+ok   f=19/100: AH fixed floor > best standalone lottery: printed 1, computed 1.000000000000
+ok   f=19/100: AH fixed opens with a targeted inquiry: printed 1, computed 1.000000000000
+ok   f=19/100: choice A attains joint guarantee: printed 1, computed 1.000000000000
+ok   f=1/5: AH fixed floor > best standalone lottery: printed 1, computed 1.000000000000
+ok   f=1/5: AH fixed opens with a targeted inquiry: printed 1, computed 1.000000000000
+ok   f=1/5: choice A attains joint guarantee: printed 1, computed 1.000000000000
+ok   best standalone lottery at .20: printed .623600, computed 0.623600000000
+ok   AH fixed mixture value .824517475-f: printed .824517475, computed 0.824517474948
+== Isolating the right to restore (f=.20) ==
+ok   fixed+slow+fast, no tracing: A: printed .465023, computed 0.465022846734
+ok   fixed+slow+fast, no tracing: H: printed .623600, computed 0.623600000000
+ok   fixed+slow+fast, no tracing: AH: printed .624517, computed 0.624517474948
+ok   still Q0+ first: printed 1, computed 1.000000000000
+ok   premium threshold without tracing: printed .674577, computed 0.674577332304
+ok   fixed + fast traced only: floor: printed .676259, computed 0.676258810752
+ok   fixed + fast traced only: threshold: printed .169282, computed 0.169281863135
+== Executable rule at f=.20 (choice): first 1 -> F with probability .493365 ==
+     AH choice first actions: S S  alpha 0.49336474314580914
+ok   probability of immediate F on a first 1: printed .493365, computed 0.493364743146
+== Separate the options (f=.20): welfare floor of the regret solution against the charter's own informed benchmark ==
+ok   compulsory ['fast']: floor of own-benchmark regret solution: printed .010431, computed 0.010431318142
+     (the maximin floor of the same menu is 0.036089)
+ok   compulsory ['guard']: floor of own-benchmark regret solution: printed .591916, computed 0.591916256398
+     (the maximin floor of the same menu is 0.594685)
+ok   compulsory ['slow']: floor of own-benchmark regret solution: printed .225007, computed 0.225006779605
+     (the maximin floor of the same menu is 0.411885)
+ok   compulsory ['slow_guard']: floor of own-benchmark regret solution: printed .543296, computed 0.543295699751
+     (the maximin floor of the same menu is 0.601815)
+ok   compulsory choice: floor of own-benchmark regret solution: printed .676259, computed 0.676258810752
+     (the maximin floor of the same menu is 0.676259)
+== Section 11.9 restore table and cheaper inquiry ==
+ok   t=1/2 H fixed f=0: printed .823600, computed 0.823600000000
+ok   t=1/2 AH fixed f=0: printed .828428, computed 0.828428137600
+ok   t=1/2 H fixed f=1/5: printed .623600, computed 0.623600000000
+ok   t=1/2 AH fixed f=1/5: printed .628428, computed 0.628428137600
+ok   t=1/2 A choice f=1/5: printed .683817, computed 0.683816667467
+ok   t=1/2 AH choice f=1/5: printed .683817, computed 0.683816667467
+ok   t=1/2 H choice f=0: printed .839117, computed 0.839117125607
+ok   t=1/2 AH choice f=0: printed .839117, computed 0.839117125607
+ok   best single, fixed, f=0: printed .823600, computed 0.823600000000
+ok   best single, choice, f=.20: printed .683817, computed 0.683816667467
+ok   AH guarantee, choice, f=0: printed .835417, computed 0.835416970124
+ok   H guarantee, choice, f=0: printed .829357, computed 0.829357473460
+
+115 comparisons, 0 failures
+RESULT: PASS

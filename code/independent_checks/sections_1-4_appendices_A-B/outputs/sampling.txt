@@ -1,0 +1,26 @@
+ok   separation vanishes at: got 7/320 want 7/320
+ok   eps=0: least n (float scan): got 707 want 707
+ok   eps=0: power nondecreasing in n up to n (float): got True want True
+ok   eps=0: exact power(n) >= .8 > exact power(n-1): got (True, True) want (True, True)
+ok   eps=0: t: got 222 want 222
+ok   eps=0: lambda rounded: got .843965 want .843965
+ok   eps=0: power at n-1 rounded: got .799319 want .799319
+ok   eps=0: power at n rounded: got .800090 want .800090
+ok   eps=1/200: least n (float scan): got 1188 want 1188
+ok   eps=1/200: power nondecreasing in n up to n (float): got True want True
+ok   eps=1/200: exact power(n) >= .8 > exact power(n-1): got (True, True) want (True, True)
+ok   eps=1/200: t: got 376 want 376
+ok   eps=1/200: lambda rounded: got .190379 want .190379
+ok   eps=1/200: power at n-1 rounded: got .799927 want .799927
+ok   eps=1/200: power at n rounded: got .800167 want .800167
+ok   eps=1/100: least n (float scan): got 2397 want 2397
+ok   eps=1/100: power nondecreasing in n up to n (float): got True want True
+ok   eps=1/100: exact power(n) >= .8 > exact power(n-1): got (True, True) want (True, True)
+ok   eps=1/100: t: got 762 want 762
+ok   eps=1/100: lambda rounded: got .613226 want .613226
+ok   eps=1/100: power at n-1 rounded: got .799877 want .799877
+ok   eps=1/100: power at n rounded: got .800003 want .800003
+ok   at eps=7/320 v1 >= v0: got True want True
+ok   P(N<=30 | n=100): got 0.208405 want 0.208405
+ok   P(N<=120 | n=400): got 0.035696 want 0.035696
+RESULT: PASS

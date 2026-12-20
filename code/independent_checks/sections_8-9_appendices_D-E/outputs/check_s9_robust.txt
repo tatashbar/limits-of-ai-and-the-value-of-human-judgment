@@ -1,0 +1,22 @@
+PASS informed value .95 for cause 2 (G then R2)
+PASS entire range A: prior-rule loss, regret (common = own), floor
+PASS entire range H: prior-rule loss, regret (common = own), floor
+PASS entire range AH: prior-rule loss, regret (common = own), floor
+PASS verified t=1/3 A: prior-rule loss, common, own, floor
+PASS verified t=1/3 H: prior-rule loss, common, own, floor
+PASS verified t=1/3 AH: prior-rule loss, common, own, floor
+PASS field plan matrix W
+PASS row weights equalize the three losses at h*
+PASS each row earns u* against y; sum y.inf - u* = h*
+PASS determinant 8755415007/6250000000
+PASS A and H best responses to y at gamma=1/4 earn at most u*
+PASS L(c) of the modified plan and L(c*) = u*
+PASS against y with stale (c*,c*,0) the joint optimum is exactly u*
+PASS c=0.907359: joint = standalone lottery = all-three lottery = h*
+PASS c=0.897359: joint strictly below standalone lottery = h*
+PASS c=1.000000: joint = standalone lottery = all-three lottery = h*
+PASS joint value on gamma in [0,1/4] = .397135560 (rounded up)
+PASS standalone lottery at gamma = 0 exceeds .428794511
+PASS equal-prior joint policy, gamma in [0,1]: worst common regret .7324736
+PASS field-only lottery .5433745
+RESULT: PASS

@@ -1,0 +1,78 @@
+[ok] vote-cell boundaries in [1/2,1]: computed [Fraction(1, 2), Fraction(27, 53), Fraction(126, 247), Fraction(11, 20), Fraction(11, 18), Fraction(3, 4), Fraction(286, 367), Fraction(42, 53), Fraction(13, 16), Fraction(121, 142), Fraction(143, 152), Fraction(189, 200), Fraction(63, 64), Fraction(1, 1)] ; text [Fraction(1, 2), Fraction(27, 53), Fraction(126, 247), Fraction(11, 20), Fraction(11, 18), Fraction(3, 4), Fraction(286, 367), Fraction(42, 53), Fraction(13, 16), Fraction(121, 142), Fraction(143, 152), Fraction(189, 200), Fraction(63, 64), Fraction(1, 1)]
+[ok] H value at 1/2: computed 0.252376112000 ; text 0.252376000000
+[ok] H limit from right at 1/2: computed 0.252376112000 ; text 0.252376000000
+[ok] H limit from left at 27/53: computed 0.252376112000 ; text 0.252376000000
+[ok] H value at 27/53: computed 0.201664568543 ; text 0.201665000000
+[ok] H limit from right at 27/53: computed 0.201664568543 ; text 0.201665000000
+[ok] H limit from left at 126/247: computed 0.201593688897 ; text 0.201594000000
+[ok] H value at 126/247: computed 0.247596653302 ; text 0.247597000000
+[ok] H limit from right at 126/247: computed 0.247596653302 ; text 0.247597000000
+[ok] H limit from left at 11/20: computed 0.240487926040 ; text 0.240488000000
+[ok] H value at 11/20: computed 0.240487926040 ; text 0.240488000000
+[ok] H limit from right at 11/20: computed 0.260306870040 ; text 0.260307000000
+[ok] H limit from left at 11/18: computed 0.249413236667 ; text 0.249413000000
+[ok] H value at 11/18: computed 0.249413236667 ; text 0.249413000000
+[ok] H limit from right at 11/18: computed 0.386065650000 ; text 0.386066000000
+[ok] H limit from left at 3/4: computed 0.338980387000 ; text 0.338980000000
+[ok] H value at 3/4: computed 0.358897819800 ; text 0.358898000000
+[ok] H limit from right at 3/4: computed 0.358897819800 ; text 0.358898000000
+[ok] H limit from left at 286/367: computed 0.349823224769 ; text 0.349823000000
+[ok] H value at 286/367: computed 0.349823224769 ; text 0.349823000000
+[ok] H limit from right at 286/367: computed 0.296529022263 ; text 0.296529000000
+[ok] H limit from left at 42/53: computed 0.292609145977 ; text 0.292609000000
+[ok] H value at 42/53: computed 0.254163286566 ; text 0.254163000000
+[ok] H limit from right at 42/53: computed 0.254163286566 ; text 0.254163000000
+[ok] H limit from left at 13/16: computed 0.248893113150 ; text 0.248893000000
+[ok] H value at 13/16: computed 0.248893113150 ; text 0.248893000000
+[ok] H limit from right at 13/16: computed 0.180400000000 ; text 0.180400000000
+[ok] H limit from left at 121/142: computed 0.180400000000 ; text 0.180400000000
+[ok] H value at 121/142: computed 0.180400000000 ; text 0.180400000000
+[ok] H limit from right at 121/142: computed 0.219996211048 ; text 0.219996000000
+[ok] H limit from left at 143/152: computed 0.195553891737 ; text 0.195554000000
+[ok] H value at 143/152: computed 0.195553891737 ; text 0.195554000000
+[ok] H limit from right at 143/152: computed 0.180400000000 ; text 0.180400000000
+[ok] H limit from left at 189/200: computed 0.180400000000 ; text 0.180400000000
+[ok] H value at 189/200: computed 0.180400000000 ; text 0.180400000000
+[ok] H limit from right at 189/200: computed 0.180400000000 ; text 0.180400000000
+[ok] H limit from left at 63/64: computed 0.180400000000 ; text 0.180400000000
+[ok] H value at 63/64: computed 0.180400000000 ; text 0.180400000000
+[ok] H limit from right at 63/64: computed 0.180400000000 ; text 0.180400000000
+[ok] H limit from left at 1: computed 0.180400000000 ; text 0.180400000000
+[ok] H value at 1: computed 0.180400000000 ; text 0.180400000000
+H interior slope changes: ['2074736/3167567', '216600389/236829371']
+[ok] H interior slope changes: computed [Fraction(2074736, 3167567), Fraction(216600389, 236829371)] ; text [Fraction(2074736, 3167567), Fraction(216600389, 236829371)]
+  H on (1/2,27/53): 0.2523761120 + 0.0000000000 r
+  H on (27/53,126/247): 0.2541863864 + -0.1030983832 r
+  H on (126/247,11/20): 0.3385306264 + -0.1782594552 r
+  H on (11/20,11/18): 0.3583495704 + -0.1782594552 r
+  H on (11/18,2074736/3167567): 0.6144269304 + -0.3736820952 r
+  H on (2074736/3167567,3/4): 0.5812311544 + -0.3230010232 r
+  H on (3/4,286/367): 0.5912496600 + -0.3098024536 r
+  H on (286/367,42/53): 0.5286285720 + -0.2978340376 r
+  H on (42/53,13/16): 0.4624901416 + -0.2628886504 r
+  H on (13/16,121/142): 0.1804000000 + 0.0000000000 r
+  H on (121/142,216600389/236829371): 0.5025764296 + -0.3316230664 r
+  H on (216600389/236829371,143/152): 0.3292961184 + -0.1421595696 r
+  H on (143/152,189/200): 0.1804000000 + 0.0000000000 r
+  H on (189/200,63/64): 0.1804000000 + 0.0000000000 r
+  H on (63/64,1): 0.1804000000 + 0.0000000000 r
+[ok] H = A crossings inside cells: computed [Fraction(132466823, 222824319), Fraction(262642537, 328610813)] ; text [Fraction(132466823, 222824319), Fraction(262642537, 328610813)]
+[ok] V_H(a0)=a: computed 15773507/62500000 ; text 15773507/62500000
+[ok] V_H(b0)=a: computed 15773507/62500000 ; text 15773507/62500000
+H>A (open pieces): [('11/20', '132466823/222824319'), ('11/18', '2074736/3167567'), ('2074736/3167567', '3/4'), ('3/4', '286/367'), ('286/367', '42/53'), ('42/53', '262642537/328610813')]
+H - A at the cuts: {'1/2': '0.0000000', '27/53': '-0.0507115', '126/247': '-0.0047795', '11/20': '-0.0118882', '11/18': '-0.0029629', '3/4': '0.1065217', '286/367': '0.0974471', '42/53': '0.0017872', '13/16': '-0.0034830', '121/142': '-0.0719761', '143/152': '-0.0568222', '189/200': '-0.0719761', '63/64': '-0.0719761', '1': '-0.0719761'}
+[ok] V_H > V_A exactly on (11/20,a0) U (11/18,b0): computed [(Fraction(11, 20), Fraction(132466823, 222824319)), (Fraction(11, 18), Fraction(262642537, 328610813))] ; text [(Fraction(11, 20), Fraction(132466823, 222824319)), (Fraction(11, 18), Fraction(262642537, 328610813))]
+[ok] cut values inside the regions are positive and none outside
+[ok] H ties A on [1/2,27/53): value at 1/2 and the first cell constant at a
+[ok] Delta_review > 0 exactly on (11/20,a0) U (11/18,c0): computed [(Fraction(11, 20), Fraction(132466823, 222824319)), (Fraction(11, 18), Fraction(27887229, 34591222))] ; text [(Fraction(11, 20), Fraction(132466823, 222824319)), (Fraction(11, 18), Fraction(27887229, 34591222))]
+[ok] Delta_review cut points consistent
+Delta_best > 0 pieces: [('42/53', '262642537/328610813'), ('262642537/328610813', '27887229/34591222'), ('42/53', '42/53'), ('262642537/328610813', '262642537/328610813')]
+[ok] Delta_best >= 0 everywhere checked
+[ok] Delta_best > 0 exactly on [42/53, c0) (on all pieces between breakpoints and at breakpoints)
+[ok] binding review: .1804 except .138324912+.0612149856r on [3/4,42/53); always below A
+[ok] binding review: exact pieces on every cell and values at every cut
+[ok] limit from the right at 11/18: computed 0.386065650000 ; text 0.386065650000
+[ok] value at 11/18: computed 74823971/300000000 ; text 74823971/300000000
+[ok] the right limit at 11/18 is the unique largest limiting value
+57 checks
+RESULT: PASS

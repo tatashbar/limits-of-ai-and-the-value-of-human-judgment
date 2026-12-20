@@ -1,0 +1,72 @@
+[ok] V_A (no r): computed 15773507/62500000 ; text 15773507/62500000
+time per solve 0.10299825668334961
+[ok] H at .8: computed 1576120133/6250000000 ; text 1576120133/6250000000
+[ok] AH at .8: computed 791889121/3125000000 ; text 791889121/3125000000
+[ok] joint gain at .8: computed 3213771/3125000000 ; text 3213771/3125000000
+[ok] fee limit per reviewed pilot: computed 3213771/1562500000 ; text 3213771/1562500000
+[ok] V_A, V_H, V_AH formulas on 63 grid points (incl. both endpoints)
+[ok] J(c0) = a: computed 15773507/62500000 ; text 15773507/62500000
+[ok] strict region and zero elsewhere (on the grid, from the exact formulas)
+[ok] P(r)<J(r) and T(r)<a at both endpoints
+[ok] P(r)-a <= 2(J(r)-a) at both endpoints (no negative Delta_best)
+P(l)-a = 0.001787175  P(u)-a = -0.003482999
+[ok] public votes at r=42/53: computed ('AAA', 'MNN', 'AAN', 'ANN') ; text ('AAA', 'MNN', 'AAN', 'ANN')
+[ok] public votes at r=1361/1696: computed ('AAA', 'MNN', 'AAN', 'ANN') ; text ('AAA', 'MNN', 'AAN', 'ANN')
+[ok] public votes at r=13/16: computed ('AAA', 'MNN', 'AAN', 'ANN') ; text ('AAA', 'MNN', 'AAN', 'ANN')
+[ok] vote change just below l and just above u
+[ok] after L Positive: stop: computed 144/625 ; text 144/625
+[ok] after L Positive: audit: computed 13199/62500 ; text 13199/62500
+[ok] after L Positive: repeat L: computed 10699/62500 ; text 10699/62500
+[ok] after L Positive: plain: computed 47014279/156250000 ; text 47014279/156250000
+[ok] after L Positive: public: computed 401533591/1562500000 ; text 401533591/1562500000
+[ok] after L Negative: stop: computed 144/625 ; text 144/625
+[ok] after L Negative: audit: computed 13199/62500 ; text 13199/62500
+[ok] after L Negative: repeat L: computed 10699/62500 ; text 10699/62500
+[ok] after L Negative: plain: computed 30627871/156250000 ; text 30627871/156250000
+[ok] after L Negative: public: computed 477996331/1562500000 ; text 477996331/1562500000
+[ok] public after positive L at r=42/53: computed 0.257675056000 ; text 0.257675056000
+[ok] public after positive L at r=13/16: computed 0.255832793200 ; text 0.255832793200
+[ok] public after negative L at r=42/53: computed 204330823/662500000 ; text 204330823/662500000
+[ok] plain after positive L beats public at r=42/53
+[ok] public after negative L at r=13/16: computed 754416763/2500000000 ; text 754416763/2500000000
+[ok] plain after positive L beats public at r=13/16
+[ok] public after negative L at r=4/5: computed 477996331/1562500000 ; text 477996331/1562500000
+[ok] plain after positive L beats public at r=4/5
+[ok] J(42/53) from its definition: computed 8435534149/33125000000 ; text 8435534149/33125000000
+[ok] T(42/53) from its definition: computed 290720823/1325000000 ; text 290720823/1325000000
+[ok] P(42/53) = immediate public pilot: computed 3367663547/13250000000 ; text 3367663547/13250000000
+[ok] J(13/16) from its definition: computed 1256645227/5000000000 ; text 1256645227/5000000000
+[ok] T(13/16) from its definition: computed 1080416763/5000000000 ; text 1080416763/5000000000
+[ok] P(13/16) = immediate public pilot: computed 4977862263/20000000000 ; text 4977862263/20000000000
+[ok] J(4/5) from its definition: computed 791889121/3125000000 ; text 791889121/3125000000
+[ok] T(4/5) from its definition: computed 681746331/3125000000 ; text 681746331/3125000000
+[ok] P(4/5) = immediate public pilot: computed 1576120133/6250000000 ; text 1576120133/6250000000
+[ok] mean plain pilot value: computed 1552843/6250000 ; text 1552843/6250000
+[ok] mean public pilot value: computed 439764961/1562500000 ; text 439764961/1562500000
+[ok] advantage of switching C_mu: computed 68609199/3125000000 ; text 68609199/3125000000
+[ok] M* - M_mu: computed 16348857/781250000 ; text 16348857/781250000
+[ok] net gain: computed 3213771/3125000000 ; text 3213771/3125000000
+audit first at l: AH 0.233876831  H 0.205424309
+[ok] audit-first AH <= .233877 at l
+[ok] audit-first H <= .205425 at l
+audit first at u: AH 0.229086739  H 0.199687050
+[ok] audit-first AH <= .233877 at u
+[ok] audit-first H <= .205425 at u
+[ok] public after audit post=4/7 r=42/53: computed 0.192840202695 ; text 0.192840203000
+[ok] public after audit post=4/7 r=13/16: computed 0.190675248571 ; text 0.190675249000
+[ok] public after audit post=4/9 r=42/53: computed 0.232989725786 ; text 0.232989726000
+[ok] public after audit post=4/9 r=13/16: computed 0.224474006667 ; text 0.224474007000
+[ok] best nonpilot after audit post=4/7: computed 10699/62500 ; text 10699/62500
+[ok] best nonpilot after audit post=4/9: computed 10699/62500 ; text 10699/62500
+r=42/53: public gross advantage after +L 0.027275, after -L 0.078024
+[ok] positive-reading advantage <= .027276 at r=42/53
+[ok] negative-reading advantage >= .07136 at r=42/53
+r=13/16: public gross advantage after +L 0.025433, after -L 0.071367
+[ok] positive-reading advantage <= .027276 at r=13/16
+[ok] negative-reading advantage >= .07136 at r=13/16
+[ok] AH: L, plain on +, stop on -: computed 67389279/312500000 ; text 67389279/312500000
+[ok] V_H and V_AH formulas on a fine fee grid at r = l, .8, u
+[ok] max of 2[J(r)-a] on [l,u] is below .005
+2[J(l)-a] = 0.004563045
+63 checks
+RESULT: PASS

@@ -1,0 +1,25 @@
+[ok] refusal mass with Y=1 at r=.8: computed (Fraction(29, 250), Fraction(1, 20)) ; text (Fraction(29, 250), Fraction(1, 20))
+[ok] ref_now: optimal value = max of the three lines at 51 grid points of [.5,1]
+[ok] ref_late: optimal value = max of the three lines at 51 grid points of [.5,1]
+[ok] immediate: first improvement threshold: computed 3068485/4992433 ; text 3068485/4992433
+[ok] late: first improvement threshold: computed 385/563 ; text 385/563
+[ok] immediate: second switch: computed 2876052/3167567 ; text 2876052/3167567
+[ok] late: second switch: computed 2233177/2644992 ; text 2233177/2644992
+[ok] ref_now at 0.6146262: computed 15773507/62500000 ; text 15773507/62500000
+[ok] ref_now at 0.6146272: computed 15773507/62500000 ; text 15773507/62500000
+[ok] ref_now at 0.6146282: computed 15773511992433/62500000000000 ; text 15773511992433/62500000000000
+[ok] ref_now at 0.9079678: computed 54602489522123979489/197972937500000000000 ; text 54602489522123979489/197972937500000000000
+[ok] ref_now at 0.9079688: computed 5460250533599/19797293750000 ; text 5460250533599/19797293750000
+[ok] ref_now at 0.9079698: computed 682531639791709/2474661718750000 ; text 682531639791709/2474661718750000
+[ok] ref_late at 0.6838356: computed 15773507/62500000 ; text 15773507/62500000
+[ok] ref_late at 0.6838366: computed 15773507/62500000 ; text 15773507/62500000
+[ok] ref_late at 0.6838376: computed 246461127947/976562500000 ; text 246461127947/976562500000
+[ok] ref_late at 0.8443029: computed 9308499513417/35034179687500 ; text 9308499513417/35034179687500
+[ok] ref_late at 0.8443039: computed 119148831/448437500 ; text 119148831/448437500
+[ok] ref_late at 0.8443049: computed 372340272519/1401367187500 ; text 372340272519/1401367187500
+[ok] immediate at .8: computed 41747421/156250000 ; text 41747421/156250000
+[ok] late at .8: computed 81881167/312500000 ; text 81881167/312500000
+[ok] pilot first optimal on the grid for both timings
+[ok] same pilot field return: computed (Fraction(-103, 2000), Fraction(1, 400)) ; text (Fraction(-103, 2000), Fraction(1, 400))
+23 checks
+RESULT: PASS

@@ -1,0 +1,76 @@
+ok   anchor: first actions at 1/2: got (Fraction(1372551, 6250000), Fraction(67389279, 312500000), Fraction(15773507, 62500000)) want (Fraction(1372551, 6250000), Fraction(67389279, 312500000), Fraction(15773507, 62500000))
+ok   anchor: regret of A: got ((Fraction(1, 1), Fraction(1, 1)), Fraction(146730983, 316418478), Fraction(2529229044252793, 3296025812500000)) want ((Fraction(1, 1), Fraction(1, 1)), Fraction(146730983, 316418478), Fraction(2529229044252793, 3296025812500000))
+ok   anchor: H and AH at r=.8: got (Fraction(1576120133, 6250000000), Fraction(791889121, 3125000000)) want (Fraction(1576120133, 6250000000), Fraction(791889121, 3125000000))
+ok   B.3 Base: got ('P', '.252376', '.767357', (Fraction(1, 1), Fraction(1, 1))) want ('P', '.252376', '.767357', (Fraction(1, 1), Fraction(1, 1)))
+ok   B.3 Pilot unavailable: got ('L', '.180400', '.819600', (Fraction(1, 1), Fraction(1, 1))) want ('L', '.180400', '.819600', (Fraction(1, 1), Fraction(1, 1)))
+ok   B.3 No refusal audit: got ('P', '.252376', '.767357', (Fraction(1, 1), Fraction(1, 1))) want ('P', '.252376', '.767357', (Fraction(1, 1), Fraction(1, 1)))
+ok   B.3 No local diagnostic: got ('P', '.243234', '.776752', (Fraction(1, 1), Fraction(1, 1))) want ('P', '.243234', '.776752', (Fraction(1, 1), Fraction(1, 1)))
+ok   B.3 One evidence date: got ('P', '.227716', '.791596', (Fraction(1, 1), Fraction(1, 1))) want ('P', '.227716', '.791596', (Fraction(1, 1), Fraction(1, 1)))
+ok   B.3 One voucher, two dates: got ('P', '.234064', '.784062', (Fraction(1, 1), Fraction(1, 1))) want ('P', '.234064', '.784062', (Fraction(1, 1), Fraction(1, 1)))
+ok   B.3 Three dates and vouchers: got ('P', '.253583', '.753598', (Fraction(1, 1), Fraction(1, 1))) want ('P', '.253583', '.753598', (Fraction(1, 1), Fraction(1, 1)))
+ok   B.3 Delivery d=0: got ('L', '.180400', '.819600', (Fraction(1, 1), Fraction(1, 1))) want ('L', '.180400', '.819600', (Fraction(1, 1), Fraction(1, 1)))
+ok   B.3 Delivery d=.25: got ('P', '.190840', '.814317', (Fraction(1, 1), Fraction(1, 1))) want ('P', '.190840', '.814317', (Fraction(1, 1), Fraction(1, 1)))
+ok   B.3 Delivery d=.50: got ('P', '.221608', '.790112', (Fraction(1, 1), Fraction(1, 1))) want ('P', '.221608', '.790112', (Fraction(1, 1), Fraction(1, 1)))
+ok   B.3 Delivery d=1: got ('P', '.283144', '.745870', (Fraction(1, 1), Fraction(1, 1))) want ('P', '.283144', '.745870', (Fraction(1, 1), Fraction(1, 1)))
+ok   B.3 Pilot fee 0: got ('P', '.332376', '.695557', (Fraction(1, 1), Fraction(1, 1))) want ('P', '.332376', '.695557', (Fraction(1, 1), Fraction(1, 1)))
+ok   B.3 Pilot fee .10: got ('P', '.232376', '.781917', (Fraction(1, 1), Fraction(1, 1))) want ('P', '.232376', '.781917', (Fraction(1, 1), Fraction(1, 1)))
+ok   B.3 Pilot fee .20: got ('L', '.180400', '.819600', (Fraction(1, 1), Fraction(1, 1))) want ('L', '.180400', '.819600', (Fraction(1, 1), Fraction(1, 1)))
+ok   B.3 Late share 0: got ('P', '.254885', '.762069', (Fraction(1, 1), Fraction(1, 1))) want ('P', '.254885', '.762069', (Fraction(1, 1), Fraction(1, 1)))
+ok   B.3 Late share .25: got ('P', '.253312', '.765648', (Fraction(1, 1), Fraction(1, 1))) want ('P', '.253312', '.765648', (Fraction(1, 1), Fraction(1, 1)))
+ok   B.3 Late share .75: got ('P', '.251440', '.769017', (Fraction(1, 1), Fraction(1, 1))) want ('P', '.251440', '.769017', (Fraction(1, 1), Fraction(1, 1)))
+ok   B.3 Late share 1: got ('P', '.250504', '.770650', (Fraction(1, 1), Fraction(1, 1))) want ('P', '.250504', '.770650', (Fraction(1, 1), Fraction(1, 1)))
+ok   B.3 No payment reports ever: got ('P', '.237173', '.776897', (Fraction(1, 1), Fraction(1, 1))) want ('P', '.237173', '.776897', (Fraction(1, 1), Fraction(1, 1)))
+ok   B.3 No confidence effects: got ('P', '.292539', '.736371', (Fraction(1, 1), Fraction(1, 1))) want ('P', '.292539', '.736371', (Fraction(1, 1), Fraction(1, 1)))
+ok   B.3 Retention D=.80: got ('P', '.193207', '.824008', (Fraction(1, 1), Fraction(1, 1))) want ('P', '.193207', '.824008', (Fraction(1, 1), Fraction(1, 1)))
+ok   speed: delta=0 and delta=1 values: got ('.2844424', '.284644') want ('.2844424', '.284644')
+ok   speed: exact change: got 63/312500 want 63/312500
+ok   speed: change equals .0002016: got 63/312500 want 63/312500
+ok   B.4 Base, r=.8: got (('.252376', '.252179', '.253405'), 'Diagnostic') want (('.252376', '.252179', '.253405'), 'Diagnostic')
+ok   B.4 One evidence date: got (('.227716', '.180400', '.227716'), 'Plain') want (('.227716', '.180400', '.227716'), 'Plain')
+ok   B.4 One voucher: got (('.234064', '.180400', '.234064'), 'Plain') want (('.234064', '.180400', '.234064'), 'Plain')
+ok   B.4 No audit access: got (('.252376', '.252179', '.253405'), 'Diagnostic') want (('.252376', '.252179', '.253405'), 'Diagnostic')
+ok   B.4 Archive only: got (('.116375', '.116375', '.116375'), 'Audit') want (('.116375', '.116375', '.116375'), 'Audit')
+ok   B.4 Uninformative L: got (('.243234', '.214508', '.243234'), 'Plain') want (('.243234', '.214508', '.243234'), 'Plain')
+ok   B.4 Perfect L: got (('.910000', '.910000', '.910000'), 'Diagnostic') want (('.910000', '.910000', '.910000'), 'Diagnostic')
+ok   B.4 No pilot access: got (('.180400', '.180400', '.180400'), 'Diagnostic') want (('.180400', '.180400', '.180400'), 'Diagnostic')
+ok   B.4 All approvals execute: got (('.283144', '.292758', '.292758'), 'Public') want (('.283144', '.292758', '.292758'), 'Public')
+ok   B.4 All reports immediate: got (('.254885', '.253951', '.261827'), 'Diagnostic') want (('.254885', '.253951', '.261827'), 'Diagnostic')
+ok   B.4 All verified reports late: got (('.250504', '.251020', '.251020'), 'Public') want (('.250504', '.251020', '.251020'), 'Public')
+ok   B.4 No payment reports: got (('.237173', '.237873', '.244983'), 'Diagnostic') want (('.237173', '.237873', '.244983'), 'Diagnostic')
+ok   B.4 No confidence effects: got (('.292539', '.305153', '.312672'), 'Diagnostic') want (('.292539', '.305153', '.312672'), 'Diagnostic')
+ok   B.4 Retention .80: got (('.193207', '.180407', '.193207'), 'Plain') want (('.193207', '.180407', '.193207'), 'Plain')
+ok   B.4 Fixed filing toll .50: got (('.000000', '.049493', '.049493'), 'Public') want (('.000000', '.049493', '.049493'), 'Public')
+ok   B.4 Fixed filing toll 1: got (('.000000', '.000000', '.000000'), 'Abstain') want (('.000000', '.000000', '.000000'), 'Abstain')
+ok   shared errors xi=0: AH value: got .325478 want .325478
+     xi=0: A=0.295082 H=0.325478 AH=0.325478 strict gain over both: False
+ok   shared errors xi=0 no strict gain: got False want False
+ok   shared errors xi=1/2: AH value: got .288829 want .288829
+     xi=1/2: A=0.262233 H=0.288829 AH=0.288829 strict gain over both: False
+ok   shared errors xi=1/2 no strict gain: got False want False
+ok   shared errors xi=1: AH value: got .253405 want .253405
+     xi=1: A=0.252376 H=0.252179 AH=0.253405 strict gain over both: True
+ok   shared errors xi=1 strict gain: got True want True
+ok   automatic implementation net field value: got -3/50 want -3/50
+ok   automatic implementation optimum and first action: got ('.180400', 'L') want ('.180400', 'L')
+ok   commitment cells: got [Fraction(3, 35), Fraction(1, 2), Fraction(29, 35)] want [Fraction(3, 35), Fraction(1, 2), Fraction(29, 35)]
+ok   votes by cell: got ['MMN / MMN', 'MMN / AMN', 'AMN / AMN', 'AAN / AMN'] want ['MMN / MMN', 'MMN / AMN', 'AMN / AMN', 'AAN / AMN']
+ok   B.2 table first action audit: got ('.47191286', '.47297771') want ('.47191286', '.47297771')
+ok   B.2 table first action diag: got ('.44886608', '.44488905') want ('.44886608', '.44488905')
+ok   B.2 table first action ('plain', Fraction(0, 1)): got ('.06386778', '.06383375') want ('.06386778', '.06383375')
+ok   B.2 table first action ('plain', Fraction(3, 35)): got ('.51534492', '.51064091') want ('.51534492', '.51064091')
+ok   B.2 table first action ('plain', Fraction(1, 2)): got ('.11116606', '.05446852') want ('.11116606', '.05446852')
+ok   B.2 table first action ('plain', Fraction(29, 35)): got ('.01743490', '-.05237864') want ('.01743490', '-.05237864')
+ok   B.2 table first action stop: got ('.00000000', '.10254801') want ('.00000000', '.10254801')
+ok   B.2 least favourable prior and regret: got ((Fraction(1, 1), Fraction(1, 1)), Fraction(5008225, 11160987), Fraction(3186009419861, 6510575750000)) want ((Fraction(1, 1), Fraction(1, 1)), Fraction(5008225, 11160987), Fraction(3186009419861, 6510575750000))
+ok   menu {0,1}: value at 1/2 and regret: got ('.1804', '.8196') want ('.1804', '.8196')
+ok   second cell at 1/2: .569108192-.627238192 z: got (Fraction(161045287, 312500000), Fraction(138643923, 312500000), Fraction(3107548, 9765625)) want (Fraction(161045287, 312500000), Fraction(138643923, 312500000), Fraction(3107548, 9765625))
+ok   second cell slope at pi_c: got -.71876215 want -.71876215
+ok   F_c: got (Fraction(-23, 25), Fraction(40187, 50000)) want (Fraction(-23, 25), Fraction(40187, 50000))
+ok   waiting raises expected capacity to 4812/5375: got 4812/5375 want 4812/5375
+ok   two active plans at pi_c (10 decimals): got [('.4694736457', '.5612161911'), ('.6160000000', '.3812039543')] want [('.4694736457', '.5612161911'), ('.6160000000', '.3812039543')]
+ok   weight on the F plan: got 33447803/119050528 want 33447803/119050528
+ok   excess regret coefficient: got 9314296020139/5952526400000 want 9314296020139/5952526400000
+ok   excess regret coefficient < 1.565: got True want True
+ok   planner table: got (Fraction(2, 1), Fraction(9, 1), Fraction(5, 1), Fraction(3, 1)) want (2, 9, 5, 3)
+ok   sources of loss: got (Fraction(6, 1), Fraction(46726493, 62500000)) want (6, Fraction(46726493, 62500000))
+RESULT: PASS

@@ -1,0 +1,32 @@
+PASS ordinary cells 3/16, 13/64, 9/20, 51/320
+PASS intensive cells 1/5, 3/5, 1/5, 0
+PASS 51/320 = (1/4)(.85)(3/4)
+PASS two zero labels for b=1: .2575 vs .325^2
+PASS label correct 41/60, reach .656, verified .13325, open verified .4
+PASS budget table (Section 9.5) values and unique joint first actions, budgets 0..25 []
+PASS strict joint gain exactly for B >= 7
+PASS Appendix E table of first choices at ten points
+PASS noncontact posterior (.2,.3,.5), refusal posterior (.4,.35,.25)
+PASS 17/43 and 68/107
+PASS .39 and .40 and eq. (gain2) = .6002016
+PASS .452 = .96(8/15)-.06
+PASS two dates / two-date handoff remove the gain
+PASS compulsory: .5424608, mean fee .0916 (disagreement .16), starts with screen
+PASS voluntary mean research fee .074
+PASS seven points: disagreement .1562557291..., mean bill 6.1562557291... points
+PASS nine points with exempt handoff after a null reaches .6002016
+PASS ten-point joint plan as in the table of Section 9.6
+PASS contradiction table (H, AH; A with thresholds 12, 13, 15)
+PASS linkable file: .94 (A, AH), .86 (H)
+PASS .44646 one-date rule, .80078125, .95, .98, .78
+PASS one date: a clean correction of cause 2 is possible exactly from 4 points (H, AH) and 13 (A)
+PASS household table of Section 9.9 (all 14 rows, three offices)
+PASS th:verify2 values at 60 points below 1/3 and at 1/3,2/5,1/2,3/4,1
+PASS th:verify2 Bernstein maxima: AH all equal the fraction; H non-U+ all .276; H U+ (.256, .269333.., 211/750)
+PASS pooled nulls: .332, .452, .583096704
+PASS 153/322 and the difference .017104896
+PASS redrawn stale key: V_A = max{.332, .31944+.16128x}, switch 157/2016, A beats H iff x > 1657/2016
+PASS A second-screen plan has expected fee .03
+PASS control values V_optional, V_required
+PASS control: independence d=.06 gives .40; flip 1/6 gives accuracy .7 and double error 1/6; plan count 291 and 162
+RESULT: PASS

@@ -1,0 +1,26 @@
+ok   control direct: got (Fraction(27, 40), Fraction(7, 8), Fraction(11, 40)) want (Fraction(27, 40), Fraction(7, 8), Fraction(11, 40))
+ok   control reviewed: got (Fraction(21, 40), Fraction(11, 20), Fraction(19, 40)) want (Fraction(21, 40), Fraction(11, 20), Fraction(19, 40))
+ok   review sacrifices/avoids/gain: got (Fraction(3, 20), Fraction(7, 40), Fraction(1, 5)) want (Fraction(3, 20), Fraction(7, 40), Fraction(1, 5))
+ok   fixed-rate zero: got 7/8 want 7/8
+ok   column sums: got (19, 19) want (19, 19)
+ok   approval thresholds: got (Fraction(1, 4), Fraction(70, 79), Fraction(28, 31), Fraction(7, 8)) want (Fraction(1, 4), Fraction(70, 79), Fraction(28, 31), Fraction(7, 8))
+ok   pooled threshold: got 56/83 want 56/83
+ok   direct rates at .75: got (Fraction(9, 10), Fraction(4, 5)) want (Fraction(9, 10), Fraction(4, 5))
+ok   public rates at .75: got (Fraction(7, 10), Fraction(1, 10)) want (Fraction(7, 10), Fraction(1, 10))
+ok   piecewise V_public - V_direct on a grid of 2000 points and all breakpoints: got True want True
+ok   sign changes: got (True, True, True, True) want (True, True, True, True)
+ok   approved cells socially positive: got True want True
+ok   q=71/80 invisible review: got 1007/1600 want 1007/1600
+ok   q=71/80 public: got 63/100 want 63/100
+ok   q=71/80 binding (Strong only): got 479/800 want 479/800
+ok   Theorem 4, n=1: strict reversals on [.75,1]: got 1 want 1
+ok   Theorem 4, n=2: strict reversals on [.75,1]: got 3 want 3
+ok   Theorem 4, n=3: strict reversals on [.75,1]: got 5 want 5
+ok   Theorem 4, n=4: strict reversals on [.75,1]: got 7 want 7
+ok   Theorem 4, n=5: strict reversals on [.75,1]: got 9 want 9
+ok   Theorem 4, n=6: strict reversals on [.75,1]: got 11 want 11
+ok   Theorem 4, n=7: strict reversals on [.75,1]: got 13 want 13
+ok   Theorem 4, n=8: strict reversals on [.75,1]: got 15 want 15
+ok   Theorem 4, n=9: strict reversals on [.75,1]: got 17 want 17
+ok   Theorem 4, n=10: strict reversals on [.75,1]: got 19 want 19
+RESULT: PASS

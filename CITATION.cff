@@ -1,0 +1,20 @@
+cff-version: 1.2.0
+message: "If you use this work, please cite it as below."
+title: "The Limits of AI and the Value of Human Judgment in Economic Policy"
+authors:
+  - family-names: "Atashbar"
+    given-names: "Tohid"
+    orcid: "https://orcid.org/0009-0006-9907-2777"
+version: "1.0"
+date-released: "2026-12-19"
+license: CC-BY-4.0
+repository-code: "https://github.com/tatashbar/limits-of-ai-and-the-value-of-human-judgment"
+abstract: "The Limits of Economic Policy — Research Series, Paper VIII. Accuracy and uptake do not determine whether AI advice improves policy. We study a transfer reform in which an adviser recommends a registry payment, officials vote, an agency executes and refusal can trigger a substitute payment. We derive the sharp set of offer effects compatible with an administrative record and show that worst-case welfare can occur at an interior execution rate. We give an exact condition for audit readings to sign welfare, and the minimum binomial audit size. Over a finite horizon, minimax-regret experimentation is the value of a finite game over contingent plans, attained by a lottery. A public assessment bit can reverse the ranking of direct submission and public review 2n − 1 times as the prior rises from .75 to 1, and mixing welfare with an approval reward loses the welfare optimum beyond an explicit weight. In exact synthetic examples, higher political approval can lower the value of a pilot and change the best first test, and a joint AI and human office gains only when a contingent use of both procedures beats the better one, a gain a small fee removes. A renewal model classifies when selective suspension stops learning and prices independent follow-up. This is Paper VIII of the series \"The Limits of Economic Policy\", which has eight papers; the footnote on page 1 lists them with their repositories. The paper has not yet been peer reviewed."
+keywords:
+  - "artificial intelligence"
+  - "human judgment"
+  - "partial identification"
+  - "minimax regret"
+  - "value of information"
+  - "policy experimentation"
+  - "transfer programs"

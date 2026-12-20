@@ -1,0 +1,32 @@
+PASS R gross minimum -.60 at r0=0
+PASS x range [-13,19]
+PASS F incorrect approved mass <= 9/70
+PASS a = 32/7 (selective failure)
+PASS a = 2 (guaranteed execution)
+PASS y max 4
+PASS selective table row (r*, V, floor, q0)
+PASS selective immediate rule worst regret = V
+PASS selective floor at lower corner = m*-V
+PASS selective m* = 32p*-13 > .06
+PASS selective equalizing prior: both filings earn m*
+PASS selective .96 > max(r*,1-r*)
+PASS selective u reaches 1 at q1=131/136
+PASS selective middle piece equalizes and slack positive on [q0,q1] (grid+ends)
+PASS selective last piece equalizes; slack positive
+PASS selective continuity at q0
+PASS selective continuity at q1
+PASS q=1 regret 119/160
+PASS guaranteed table row (r*, V, floor, q0)
+PASS guaranteed immediate rule worst regret = V
+PASS guaranteed floor at lower corner = m*-V
+PASS guaranteed m* = 32p*-13 > .06
+PASS guaranteed equalizing prior: both filings earn m*
+PASS guaranteed .96 > max(r*,1-r*)
+PASS guaranteed u reaches 1 at q1=131/136
+PASS guaranteed middle piece equalizes and slack positive on [q0,q1] (grid+ends)
+PASS guaranteed last piece equalizes; slack positive
+PASS guaranteed continuity at q0
+PASS guaranteed continuity at q1
+PASS rank example lower bound 6/175
+PASS launch net flow bound .20(.70)-.08 = .06
+RESULT: PASS

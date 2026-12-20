@@ -1,0 +1,13 @@
+[ok] Figure 2: P-L00 boundary at d=0 is .059672592
+[ok] Figure 2: corner d*: computed 0.805789100000 ; text 0.805789103848
+[ok] Figure 2: corner fee: computed 0.158842150000 ; text 0.158842152884
+[ok] Figure 2: P-L10 tie at d=1: computed 27746153/156250000 ; text 27746153/156250000
+[ok] Figure 2: L10-L00 tie at d=1: computed 7340333/39062500 ; text 7340333/39062500
+[ok] Figure 3: x of c0: computed 0.685432322890 ; text 0.685432320000
+[ok] Figure 3: y of the fee limit at l: computed 0.912609074717 ; text 0.912609000000
+[ok] Figure 3: x of r=.8: computed 0.376470588235 ; text 0.376470000000
+[ok] Figure 3: y of .00205681344: computed 0.411362688000 ; text 0.411363000000
+[ok] Figure 4: 22 plotted segments agree with the solver at two interior points each (tolerance 2e-8)
+[ok] Figure 5: 10 plotted vertices and all midpoints agree with the solver (1e-11)
+11 checks
+RESULT: PASS

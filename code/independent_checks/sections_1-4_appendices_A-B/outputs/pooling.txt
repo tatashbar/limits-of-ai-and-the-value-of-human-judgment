@@ -1,0 +1,20 @@
+ok   stratum 2 interval: got (Fraction(-7, 200), Fraction(11, 40)) want (Fraction(-7, 200), Fraction(11, 40))
+ok   combined interval: got (Fraction(-22, 125), Fraction(47, 100)) want (Fraction(-22, 125), Fraction(47, 100))
+ok   separate caps certify: got 7/250 want 7/250
+ok   pooled U: got 19/125 want 19/125
+ok   stratum ranges: got ((Fraction(1, 20), Fraction(13, 50)), (Fraction(1, 25), Fraction(1, 5))) want ((Fraction(1, 20), Fraction(13, 50)), (Fraction(1, 25), Fraction(1, 5)))
+     phi1 breakpoints ['1/20', '1/10', '3/20', '13/50'] slopes ['-5', '-4', '-2']
+     phi2 breakpoints ['1/25', '7/100', '1/8', '1/5'] slopes ['-5/2', '-2', '-1']
+ok   pooled least welfare at U=.046: got 33/100 want 33/100
+ok   pooled least welfare at U=.076: got 9/50 want 9/50
+ok   pooled least welfare at U=.106: got 3/50 want 3/50
+ok   pooled least welfare at U=.118: got 3/100 want 3/100
+ok   pooled least welfare at U=.184: got -51/500 want -51/500
+ok   pooled least welfare at U=.206: got -73/500 want -73/500
+ok   pooled least welfare at U=.236: got -22/125 want -22/125
+ok   pooled minimum at .152: got -19/500 want -19/500
+ok   attained at (r1,r2)=(.17,.125): got -19/500 want -19/500
+ok   slope on [.118,.206]: got {Fraction(-2, 1)} want {Fraction(-2, 1)}
+ok   greatest safe pooled cap: got (Fraction(0, 1), 0.133) want (Fraction(0, 1), 0.133)
+ok   greedy allocation equals the exact pooled minimum for every cap on a 1/1000 grid
+RESULT: PASS

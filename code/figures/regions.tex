@@ -1,0 +1,36 @@
+\begin{tikzpicture}[font=\sffamily\footnotesize]
+\begin{scope}[x=7cm,y=13cm]
+\fill[pale] (0,0) rectangle (1,.21);
+\fill[teal!24] (0,0) --(1,0)--(1,.1775753792)--(.8057891,.15884215)--(0,.059672592)--cycle;
+\fill[rust!72] (.8057891,.15884215)--(1,.1775753792)--(1,.1879125248)--cycle;
+\draw[teal,very thick] (0,.059672592)--(.8057891,.15884215)--(1,.1775753792);
+\draw[rust,thick] (.8057891,.15884215)--(1,.1879125248);
+\draw[ink] (0,.21)--(0,0)--(1,0);
+\foreach \x/\s in {0/0,.25/.25,.5/.50,.75/.75,1/1}
+  \draw[ink] (\x,0)--++(0,-.006) node[below] {\s};
+\foreach \y/\s in {.05/.05,.10/.10,.15/.15,.20/.20}
+  \draw[ink] (0,\y)--++(-.012,0) node[left] {\s};
+\node[above right,ink] at (-.02,.21) {Pilot fee};
+\node[below,ink] at (.5,-.036) {Delivery probability};
+\node[ink] at (.265,.157) {Diagnostic only};
+\node[ink] at (.42,.049) {Pilot first};
+\fill[ink] (.75,.08) circle (1.75pt) node[right] {Base};
+\draw[muted,densely dashed] (.78,.146) rectangle (1,.20);
+\end{scope}
+\begin{scope}[shift={(8.55cm,0)},x=15.45cm,y=50.55cm]
+\fill[pale] (0,0) rectangle (.22,.054);
+\fill[teal!24] (0,0)--(.22,0)--(.22,.03157538)--(.0257891,.01284215)--(0,.00966825)--cycle;
+\fill[rust!72] (.0257891,.01284215)--(.22,.03157538)--(.22,.04191252)--cycle;
+\draw[teal,very thick] (0,.00966825)--(.0257891,.01284215)--(.22,.03157538);
+\draw[rust,thick] (.0257891,.01284215)--(.22,.04191252);
+\draw[ink] (0,.054)--(0,0)--(.22,0);
+\foreach \x/\s in {0/.78,.12/.90,.22/1}
+ \draw[ink] (\x,0)--++(0,-.0014)node[below]{\s};
+\foreach \y/\s in {.004/.15,.024/.17,.044/.19}
+ \draw[ink] (0,\y)--++(-.005,0)node[left]{\s};
+\node[ink,above] at (.11,.054) {High delivery};
+\node[ink,align=center,font=\sffamily\scriptsize] at (.078,.043) {Diagnostic, then pilot\\only on positive};
+\draw[ink,->] (.118,.035)--(.159,.029);
+\node[below,ink] at (.11,-.00925) {Enlarged region};
+\end{scope}
+\end{tikzpicture}

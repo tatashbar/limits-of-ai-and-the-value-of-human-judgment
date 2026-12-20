@@ -1,0 +1,2 @@
+consistent releases: 448, inconsistent releases: 1052, failures: 0
+RESULT: PASS

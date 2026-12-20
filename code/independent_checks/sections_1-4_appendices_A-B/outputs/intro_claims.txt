@@ -1,0 +1,8 @@
+ok   public procedure value at r=3/4: got .358898 want .358898
+ok   public procedure value at r=4/5: got .252179 want .252179
+ok   public procedure value at r=1: got .180400 want .180400
+ok   optional perfect private reading: got .298673 want .298673
+     private: P(+|N)=22/47 (0.4681), P(+|N,Y=1)=25/83 (0.3012)
+ok   private: positive reading on a refusal lowers the posterior: got (True, True) want (True, True)
+ok   public: positive reading on a refusal gives posterior one: got 1 want 1
+RESULT: PASS

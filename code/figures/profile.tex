@@ -1,0 +1,23 @@
+% The three segments are regenerated and checked in results/scenarios.json.
+\begin{tikzpicture}[x=1.54cm,y=1.0cm,font=\sffamily\small]
+\fill[pale] (0,0) rectangle (3.5,4.69);
+\foreach \yy/\val in {0.0/-.27,.77/-.16,1.89/0,2.94/.15,4.69/.40}{
+  \draw[linecol,thin] (0,\yy)--(8.4,\yy);
+  \node[left,muted] at (-.03,\yy){$\val$};
+}
+\draw[muted] (0,1.89)--(8.4,1.89);
+\draw[teal,densely dashed] (3.5,0)--(3.5,4.69);
+\foreach \xx/\val in {0/.05,2/.10,3.5/.1375,4/.15,6/.20,8.4/.26}{
+  \draw[muted] (\xx,0)--(\xx,-.08);
+  \node[below,muted] at (\xx,-.07){$\val$};
+}
+\draw[teal,line width=1.55pt] (0,4.69)--(2,2.94)--(3.5,1.89);
+\draw[rust,line width=1.55pt] (3.5,1.89)--(4,1.54)--(8.4,0);
+\foreach \xx/\yy in {0/4.69,2/2.94,3.5/1.89,4/1.54,8.4/0}{
+ \fill[ink] (\xx,\yy) circle (2pt);
+}
+\node[anchor=west,teal,font=\sffamily\bfseries\small] at (3.68,3.98){Zero at 13.75\% of all offers};
+\node[anchor=west,ink] at (3.68,3.4){34.375\% of refusals};
+\node[anchor=west,muted,font=\sffamily\footnotesize] at (0,5.08){Least net welfare per offer};
+\node[anchor=east,muted,font=\sffamily\footnotesize] at (8.4,-.78){Harmful fallbacks as a share of all offers};
+\end{tikzpicture}

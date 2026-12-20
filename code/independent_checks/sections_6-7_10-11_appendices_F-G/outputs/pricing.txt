@@ -1,0 +1,208 @@
+number of pieces: 10
+envelope agrees with the recursion at 38 points
+== Appendix F.6: the ten left endpoints ==
+ok   ten pieces: printed 10, computed 10.000000000000
+ok   left endpoint: printed 0, computed 0.000000000000
+ok   left endpoint: printed .119891, computed 0.119891032723
+ok   left endpoint: printed .272238, computed 0.272237981310
+ok   left endpoint: printed .291214, computed 0.291213804938
+ok   left endpoint: printed .415718, computed 0.415717965896
+ok   left endpoint: printed .485269, computed 0.485268726795
+ok   left endpoint: printed .742516, computed 0.742516264982
+ok   left endpoint: printed .749537, computed 0.749536921498
+ok   left endpoint: printed .882933, computed 0.882932637259
+ok   left endpoint: printed .925948, computed 0.925948319678
+ok   outside interval [0,..] starts with immediate F: printed 1, computed 1.000000000000
+ok   outside interval [..,1] starts with immediate R: printed 1, computed 1.000000000000
+ok   interior intervals start with a screen: printed 1, computed 1.000000000000
+ok   R_* = 1 - min V: printed .323741189, computed 0.323741189248
+ok   unsplit loss to 11 places: printed .32374118925, computed 0.323741189248
+ok   V(1/2): printed .683816667, computed 0.683816667467
+ok   min V at t_A=.415717966: printed 1, computed 1.000000000000
+ok   t_A: printed .415717966, computed 0.415717965896
+== Theorem 31 (one fixed question) ==
+ok   cutoff lower end > .419229993: printed 1, computed 1.000000000000
+ok   cutoff upper end < .419229995: printed 1, computed 1.000000000000
+ok   residual regret (9 places): printed .147285610, computed 0.147285610337
+ok   residual bracket width < 1e-11: printed 1, computed 1.000000000000
+ok   residual lies in [.14728561033,.14728561035]: printed 1, computed 1.000000000000
+ok   break-even price: printed .176455579, computed 0.176455578911
+ok   implementable cutoff .41923 loses < 1e-7: printed 1, computed 1.000000000000
+ok   successful share (3+tau)/8: printed .42740375, computed 0.427403750000
+ok   V at the cutoff (informed endpoint payoff): printed .676562230, computed 0.676562230042
+ok   adverse mean prior, low: printed .119891033, computed 0.119891032723
+ok   adverse mean prior, high: printed .742516265, computed 0.742516264982
+== Section 11.5 overlap table ==
+ok   Delta=0 cutoff: printed .419230, computed 0.419229994034
+ok   Delta=0 residual: printed .147286, computed 0.147285610337
+ok   Delta=0 largest fee: printed .176456, computed 0.176455578911
+ok   Delta=.05 cutoff: printed .423712, computed 0.423711766584
+ok   Delta=.05 residual: printed .159115, computed 0.159114927785
+ok   Delta=.05 largest fee: printed .164626, computed 0.164626261463
+ok   Delta=.10 cutoff: printed .430582, computed 0.430581610326
+ok   Delta=.10 residual: printed .169063, computed 0.169063449137
+ok   Delta=.10 largest fee: printed .154678, computed 0.154677740111
+ok   Delta=.25 cutoff: printed .476903, computed 0.476902600877
+ok   Delta=.25 residual: printed .195584, computed 0.195584049774
+ok   Delta=.25 largest fee: printed .128157, computed 0.128157139474
+ok   Delta=.50 at cutoff .5: residual = R_*: printed .323741, computed 0.323741189248
+ok   Delta=.50: no split helps (every split leaves full interval): printed 1, computed 1.000000000000
+ok   fixed contract at .16: buy at .05 (fee < R*-res): printed 1, computed 1.000000000000
+ok   fixed contract at .16: too expensive at .10: printed 1, computed 1.000000000000
+== Section 11.6 instructions after the answer ==
+     low lottery: lines 1,2; weight on line 1 = 0.218757; first actions stop, S
+     high lottery: lines 6,7; weight on line 6 = 0.183773; first actions S, S
+ok   low: probability of fixed F: printed .218757, computed 0.218757331621
+ok   low: floor: printed .529277, computed 0.529276618242
+ok   high: floor: printed .529277, computed 0.529276620950
+ok   low: regret: printed .147286, computed 0.147285611800
+ok   high: regret: printed .147286, computed 0.147285609092
+ok   full file, choice: floor: printed .676259, computed 0.676258810752
+     high lottery, action after a first 0: ('stop', 'R_guard') | ('stop', 'R_fixed')
+ok   high: probability of R* after a first 0: printed .183773, computed 0.183773086742
+ok   low: H common regret: printed .206119, computed 0.206118758599
+ok   low: H own regret: printed .193596, computed 0.193596393640
+ok   high: H common regret: printed .168939, computed 0.168938508838
+ok   high: H own regret: printed .162631, computed 0.162631455931
+ok   low: best lottery without joint office: printed .181831, computed 0.181830705336
+ok   A and AH informed values agree at 0.00000: printed 1, computed 1.000000000000
+ok   A and AH informed values agree at 0.41923: printed 1, computed 1.000000000000
+ok   A and AH informed values agree at 1.00000: printed 1, computed 1.000000000000
+ok   high: A attains the joint regret: printed .147286, computed 0.147285609092
+== Section 11.7 settlement table ==
+ok   Fixed t=0.00000 elig: printed 2.751, computed 2.751131109857
+ok   Fixed t=0.00000 oth: printed -6.558, computed -6.558291927724
+ok   Fixed t=0.00000 tre: printed 1.681, computed 1.680547182959
+ok   Fixed t=0.00000 adopt: printed .1713, computed 0.171349506149
+ok   Fixed t=0.00000 miss: printed .8399, computed 0.839914810736
+ok   Fixed t=0.00000 net = 2 elig + other + treasury: printed 1643236313/2631209500, computed 0.624517474948
+ok   Fixed t=1.00000 elig: printed 1.874, computed 1.873686989957
+ok   Fixed t=1.00000 oth: printed -23.909, computed -23.908900116087
+ok   Fixed t=1.00000 tre: printed 20.786, computed 20.786043611123
+ok   Fixed t=1.00000 adopt: printed .7352, computed 0.735187453831
+ok   Fixed t=1.00000 miss: printed .4786, computed 0.478646914280
+ok   Fixed t=1.00000 net = 2 elig + other + treasury: printed 1643236313/2631209500, computed 0.624517474948
+ok   Choice t=0.00000 elig: printed 2.425, computed 2.424569146207
+ok   Choice t=0.00000 oth: printed -7.078, computed -7.078127300328
+ok   Choice t=0.00000 tre: printed 2.905, computed 2.905247818668
+ok   Choice t=0.00000 adopt: printed .1925, computed 0.192531007066
+ok   Choice t=0.00000 miss: printed .8312, computed 0.831236509519
+ok   Choice t=0.00000 net = 2 elig + other + treasury: printed 249145463692328953/368417327406250000, computed 0.676258810752
+ok   Choice t=1.00000 elig: printed 1.621, computed 1.621411868460
+ok   Choice t=1.00000 oth: printed -20.536, computed -20.536495830577
+ok   Choice t=1.00000 tre: printed 17.970, computed 17.969930904410
+ok   Choice t=1.00000 adopt: printed .6313, computed 0.631261451830
+ok   Choice t=1.00000 miss: printed .5521, computed 0.552135500972
+ok   Choice t=1.00000 net = 2 elig + other + treasury: printed 249145463692328953/368417327406250000, computed 0.676258810752
+ok   Low t=0.00000 elig: printed 2.823, computed 2.822816539364
+ok   Low t=0.00000 oth: printed -5.750, computed -5.750404478768
+ok   Low t=0.00000 tre: printed .957, computed 0.957485788240
+ok   Low t=0.00000 adopt: printed .1445, computed 0.144492332040
+ok   Low t=0.00000 miss: printed .8566, computed 0.856624836317
+ok   Low t=0.00000 net = 2 elig + other + treasury: printed 17740202234722768648860059/20804389465243380760750000, computed 0.852714388200
+ok   Low t=0.41923 elig: printed 2.261, computed 2.260847753631
+ok   Low t=0.41923 oth: printed -9.992, computed -9.992151703808
+ok   Low t=0.41923 tre: printed 6.000, computed 5.999732814788
+ok   Low t=0.41923 adopt: printed .2871, computed 0.287108236385
+ok   Low t=0.41923 miss: printed .7709, computed 0.770913713183
+ok   Low t=0.41923 net = 2 elig + other + treasury: printed 27528192251861793037538772298241/52010973663108451901875000000000, computed 0.529276618242
+ok   High t=0.41923 elig: printed 1.859, computed 1.858713276148
+ok   High t=0.41923 oth: printed -16.303, computed -16.302983537262
+ok   High t=0.41923 tre: printed 13.115, computed 13.114833605916
+ok   High t=0.41923 adopt: printed .4941, computed 0.494144202093
+ok   High t=0.41923 miss: printed .6396, computed 0.639591977335
+ok   High t=0.41923 net = 2 elig + other + treasury: printed 1298391016743656614675757/2453142582444375000000000, computed 0.529276620950
+ok   High t=1.00000 elig: printed 1.831, computed 1.831444200029
+ok   High t=1.00000 oth: printed -23.581, computed -23.581137339482
+ok   High t=1.00000 tre: printed 20.771, computed 20.770963330332
+ok   High t=1.00000 adopt: printed .7253, computed 0.725320080011
+ok   High t=1.00000 miss: printed .4859, computed 0.485929209992
+ok   High t=1.00000 net = 2 elig + other + treasury: printed 10459149914993565547/12265712912221875000, computed 0.852714390908
+== Approval reward paragraph ==
+ok   R approved mass incl. failures (.30+.10+.20): printed .60, computed 0.600000000000
+ok   guard R in cause 1: printed .317179, computed 0.317178841310
+== Theorem 32: private choice of one question ==
+ok   55 rows: printed 55, computed 55.000000000000
+ok   47 columns: printed 47, computed 47.000000000000
+ok   k=0: exact certificate (upper = lower): printed 1, computed 1.000000000000
+ok   k=0: game value: printed .093044708, computed 0.093044707520
+ok   k=0: purchase probability: printed 1, computed 1.000000000000
+ok   k=1/5: exact certificate (upper = lower): printed 1, computed 1.000000000000
+ok   k=1/5: game value: printed .273291062, computed 0.273291062411
+ok   k=1/5: purchase probability: printed .524511533, computed 0.524511533323
+ok   reduction vs R_*: printed .05045, computed 0.050450126836
+== Break-even for any purchase (Appendix F.7) ==
+ok   k=0.322741: value < R_* iff k < R_*: printed 1, computed 1.000000000000
+ok   k=0.323741: value < R_* iff k < R_*: printed 1, computed 1.000000000000
+ok   k=0.324741: value < R_* iff k < R_*: printed 1, computed 1.000000000000
+ok   V(1/2) - 1 + 1/4 <= 0: printed 1, computed 1.000000000000
+== Section 11.8 draw table ==
+ok   range from 0: certificate: printed 1, computed 1.000000000000
+ok   range from 0: purchase rate: printed 1, computed 1.000000000000
+ok   range from 0: intercept b: printed .093044708, computed 0.093044707520
+ok   range from .112019590: certificate: printed 1, computed 1.000000000000
+ok   range from .112019590: purchase rate: printed .993536720, computed 0.993536720324
+ok   range from .112019590: intercept b: printed .093768721, computed 0.093768721462
+ok   range from .119647537: certificate: printed 1, computed 1.000000000000
+ok   range from .119647537: purchase rate: printed .945407247, computed 0.945407246947
+ok   range from .119647537: intercept b: printed .099527294, computed 0.099527294427
+ok   range from .127758677: certificate: printed 1, computed 1.000000000000
+ok   range from .127758677: purchase rate: printed .943263931, computed 0.943263930794
+ok   range from .127758677: intercept b: printed .099801122, computed 0.099801121662
+ok   range from .160995294: certificate: printed 1, computed 1.000000000000
+ok   range from .160995294: purchase rate: printed .910448956, computed 0.910448955972
+ok   range from .160995294: intercept b: printed .105084178, computed 0.105084178181
+ok   range from .162619023: certificate: printed 1, computed 1.000000000000
+ok   range from .162619023: purchase rate: printed .796409856, computed 0.796409855871
+ok   range from .162619023: intercept b: printed .123629105, computed 0.123629105179
+ok   range from .164555954: certificate: printed 1, computed 1.000000000000
+ok   range from .164555954: purchase rate: printed .604790472, computed 0.604790472308
+ok   range from .164555954: intercept b: printed .155161216, computed 0.155161215659
+ok   range from .164706236: certificate: printed 1, computed 1.000000000000
+ok   range from .164706236: purchase rate: printed .537997018, computed 0.537997018084
+ok   range from .164706236: intercept b: printed .166162514, computed 0.166162514066
+ok   range from .165084290: certificate: printed 1, computed 1.000000000000
+ok   range from .165084290: purchase rate: printed .524511533, computed 0.524511533323
+ok   range from .165084290: intercept b: printed .168388756, computed 0.168388755747
+ok   range from .236749074: certificate: printed 1, computed 1.000000000000
+ok   range from .236749074: purchase rate: printed .495185451, computed 0.495185451213
+ok   range from .236749074: intercept b: printed .175331679, computed 0.175331678516
+ok   range from .257248031: certificate: printed 1, computed 1.000000000000
+ok   range from .257248031: purchase rate: printed .316183333, computed 0.316183332533
+ok   range from .257248031: intercept b: printed .221379621, computed 0.221379621153
+ok   range from .323741189: certificate: printed 1, computed 1.000000000000
+ok   range from .323741189: purchase rate: printed 0, computed 0.000000000000
+ok   range from .323741189: intercept b: printed .323741189, computed 0.323741189248
+ok   boundary between rows 1 and 2: printed .112019590, computed 0.112019590361
+ok   game value at that boundary equals both lines: printed 1, computed 1.000000000000
+ok   boundary between rows 2 and 3: printed .119647537, computed 0.119647537377
+ok   game value at that boundary equals both lines: printed 1, computed 1.000000000000
+ok   boundary between rows 3 and 4: printed .127758677, computed 0.127758676755
+ok   game value at that boundary equals both lines: printed 1, computed 1.000000000000
+ok   boundary between rows 4 and 5: printed .160995294, computed 0.160995293978
+ok   game value at that boundary equals both lines: printed 1, computed 1.000000000000
+ok   boundary between rows 5 and 6: printed .162619023, computed 0.162619022619
+ok   game value at that boundary equals both lines: printed 1, computed 1.000000000000
+ok   boundary between rows 6 and 7: printed .164555954, computed 0.164555954067
+ok   game value at that boundary equals both lines: printed 1, computed 1.000000000000
+ok   boundary between rows 7 and 8: printed .164706236, computed 0.164706235585
+ok   game value at that boundary equals both lines: printed 1, computed 1.000000000000
+ok   boundary between rows 8 and 9: printed .165084290, computed 0.165084290247
+ok   game value at that boundary equals both lines: printed 1, computed 1.000000000000
+ok   boundary between rows 9 and 10: printed .236749074, computed 0.236749073515
+ok   game value at that boundary equals both lines: printed 1, computed 1.000000000000
+ok   boundary between rows 10 and 11: printed .257248031, computed 0.257248031346
+ok   game value at that boundary equals both lines: printed 1, computed 1.000000000000
+ok   boundary between rows 11 and 12: printed .323741189, computed 0.323741189248
+ok   game value at that boundary equals both lines: printed 1, computed 1.000000000000
+== Five instructions at k=.20 ==
+ok   cutoff of plans 1 and 8: printed .309938345, computed 0.309938345141
+ok   cutoff of plans 1 and 9: printed .328582270, computed 0.328582270073
+ok   cutoff of plans 1 and 10: printed .500000000, computed 0.500000000000
+ok   printed instruction mixture is optimal at .20 (worst loss = value, to 9 places): printed .273291062, computed 0.273291062471
+ok   printed mixture purchase probability: printed .524511533, computed 0.524511533000
+ok   exact optimal mixture equals the printed one (to 9 places): printed 1, computed 1.000000000000
+ok   printed adverse distribution: every row loses at least the value (9 places): printed .273291062, computed 0.273291062350
+
+191 comparisons, 0 failures
+RESULT: PASS

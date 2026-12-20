@@ -1,0 +1,158 @@
+[ok] A: least favorable prior: computed 146730983/316418478 ; text 146730983/316418478
+[ok] A: joint solver at (1-p)000+p111, p=0.5000: computed 15773507/62500000 ; text 15773507/62500000
+[ok] A: joint solver at (1-p)000+p111, p=0.4637: computed 766796768247207/3296025812500000 ; text 766796768247207/3296025812500000
+[ok] H: least favorable prior: computed 8614147/18402632 ; text 8614147/18402632
+[ok] H: joint solver at (1-p)000+p111, p=0.5000: computed 1576120133/6250000000 ; text 1576120133/6250000000
+[ok] H: joint solver at (1-p)000+p111, p=0.4681: computed 14382630605819051/57508225000000000 ; text 14382630605819051/57508225000000000
+[ok] AH: least favorable prior: computed 178303605/355535953 ; text 178303605/355535953
+[ok] AH: joint solver at (1-p)000+p111, p=0.5000: computed 791889121/3125000000 ; text 791889121/3125000000
+[ok] AH: joint solver at (1-p)000+p111, p=0.5015: computed 562625964141719/2222099706250000 ; text 562625964141719/2222099706250000
+[ok] A: lottery equalizes 000 and 111: computed 766796768247207/3296025812500000 ; text 766796768247207/3296025812500000
+[ok] A: lottery value = m_j: computed 766796768247207/3296025812500000 ; text 766796768247207/3296025812500000
+[ok] A: stated plan optimal at p_j: computed 766796768247207/3296025812500000 ; text 766796768247207/3296025812500000
+[ok] A: stated plan optimal at p_j: computed 766796768247207/3296025812500000 ; text 766796768247207/3296025812500000
+[ok] H: lottery equalizes 000 and 111: computed 14382630605819051/57508225000000000 ; text 14382630605819051/57508225000000000
+[ok] H: lottery value = m_j: computed 14382630605819051/57508225000000000 ; text 14382630605819051/57508225000000000
+[ok] H: stated plan optimal at p_j: computed 14382630605819051/57508225000000000 ; text 14382630605819051/57508225000000000
+[ok] H: stated plan optimal at p_j: computed 14382630605819051/57508225000000000 ; text 14382630605819051/57508225000000000
+[ok] AH: lottery equalizes 000 and 111: computed 562625964141719/2222099706250000 ; text 562625964141719/2222099706250000
+[ok] AH: lottery value = m_j: computed 562625964141719/2222099706250000 ; text 562625964141719/2222099706250000
+[ok] AH: stated plan optimal at p_j: computed 562625964141719/2222099706250000 ; text 562625964141719/2222099706250000
+[ok] AH: stated plan optimal at p_j: computed 562625964141719/2222099706250000 ; text 562625964141719/2222099706250000
+A plans at 000/111: [('0.4499237856', '-0.0186324000'), ('-0.0196153600', '0.5243675840')]
+[ok] 000 A: comparator: computed 1 ; text 1
+[ok] 000 A: regret of the lottery: computed 0.767357171373 ; text 0.767357171000
+[ok] 000 H: comparator: computed 1 ; text 1
+[ok] 000 H: regret of the lottery: computed 0.749903068547 ; text 0.749903069000
+[ok] 000 AH: comparator: computed 1 ; text 1
+[ok] 000 AH: regret of the lottery: computed 0.746804356907 ; text 0.746804357000
+[ok] 111 A: comparator: computed 1 ; text 1
+[ok] 111 A: regret of the lottery: computed 0.767357171373 ; text 0.767357171000
+[ok] 111 H: comparator: computed 1 ; text 1
+[ok] 111 H: regret of the lottery: computed 0.749903068547 ; text 0.749903069000
+[ok] 111 AH: comparator: computed 1 ; text 1
+[ok] 111 AH: regret of the lottery: computed 0.746804356907 ; text 0.746804357000
+[ok] 001,110 A: comparator: computed 15773507/62500000 ; text 15773507/62500000
+[ok] 001,110 A: regret of the lottery: computed 0.581974394137 ; text 0.581974394000
+[ok] 001,110 A: falls short of endpoint regret by more than .12
+[ok] 001,110 H: comparator: computed 1576120133/6250000000 ; text 1576120133/6250000000
+[ok] 001,110 H: regret of the lottery: computed 0.589369073866 ; text 0.589369074000
+[ok] 001,110 H: falls short of endpoint regret by more than .12
+[ok] 001,110 AH: comparator: computed 791889121/3125000000 ; text 791889121/3125000000
+[ok] 001,110 AH: regret of the lottery: computed 0.620807997375 ; text 0.620807997000
+[ok] AH earns about -.36740 on 001,110: computed -0.367403478655 ; text -0.367400000000
+[ok] 001,110 AH: falls short of endpoint regret by more than .12
+[ok] 010,101 A: comparator: computed 15773507/62500000 ; text 15773507/62500000
+[ok] 010,101 A: regret of the lottery: computed 0.179155952476 ; text 0.179155952000
+[ok] 010,101 A: falls short of endpoint regret by more than .12
+[ok] 010,101 H: comparator: computed 1576120133/6250000000 ; text 1576120133/6250000000
+[ok] 010,101 H: regret of the lottery: computed 0.297901897312 ; text 0.297901897000
+[ok] 010,101 H: falls short of endpoint regret by more than .12
+[ok] 010,101 AH: comparator: computed 791889121/3125000000 ; text 791889121/3125000000
+[ok] 010,101 AH: regret of the lottery: computed 0.329115880865 ; text 0.329115881000
+[ok] 010,101 AH: falls short of endpoint regret by more than .12
+[ok] 011,100 A: comparator: computed 15773507/62500000 ; text 15773507/62500000
+[ok] 011,100 A: regret of the lottery: computed 0.429514437632 ; text 0.429514438000
+[ok] 011,100 A: falls short of endpoint regret by more than .12
+[ok] 011,100 H: comparator: computed 1576120133/6250000000 ; text 1576120133/6250000000
+[ok] 011,100 H: regret of the lottery: computed 0.293549466381 ; text 0.293549466000
+[ok] 011,100 H: falls short of endpoint regret by more than .12
+[ok] 011,100 AH: comparator: computed 791889121/3125000000 ; text 791889121/3125000000
+[ok] 011,100 AH: regret of the lottery: computed 0.298614026773 ; text 0.298614027000
+[ok] 011,100 AH: falls short of endpoint regret by more than .12
+[ok] 001,010,100 A: comparator: computed 1/3 ; text 1/3
+[ok] 001,010,100 A: regret of the lottery: computed 0.460683464205 ; text 0.460683464000
+[ok] 001,010,100 A: falls short of endpoint regret by more than .12
+[ok] 001,010,100 H: comparator: computed 1/3 ; text 1/3
+[ok] 001,010,100 H: regret of the lottery: computed 0.483802536878 ; text 0.483802537000
+[ok] 001,010,100 H: falls short of endpoint regret by more than .12
+[ok] 001,010,100 AH: comparator: computed 1/3 ; text 1/3
+[ok] 001,010,100 AH: regret of the lottery: computed 0.490461260406 ; text 0.490461260000
+[ok] 001,010,100 AH: falls short of endpoint regret by more than .12
+[ok] 011,101,110 A: comparator: computed 1/3 ; text 1/3
+[ok] 011,101,110 A: regret of the lottery: computed 0.494994167959 ; text 0.494994168000
+[ok] 011,101,110 A: falls short of endpoint regret by more than .12
+[ok] 011,101,110 H: comparator: computed 1/3 ; text 1/3
+[ok] 011,101,110 H: regret of the lottery: computed 0.465719312268 ; text 0.465719312000
+[ok] 011,101,110 H: falls short of endpoint regret by more than .12
+[ok] 011,101,110 AH: comparator: computed 1/3 ; text 1/3
+[ok] 011,101,110 AH: regret of the lottery: computed 0.501754972163 ; text 0.501754972000
+[ok] 011,101,110 AH: falls short of endpoint regret by more than .12
+[ok] every mixture of the seven generators has equal margins
+[ok] equal margins imply P(e_i)-P(1-e_i) constant (300 random exact laws)
+[ok] A P: pilot flow under minus is negative
+[ok] A P: positive pilot flow at most .0049
+[ok] H Q: pilot flow under minus is negative
+[ok] H Q: positive pilot flow at most .0049
+[ok] AH P: pilot flow under minus is negative
+[ok] AH P: positive pilot flow at most .0049
+[ok] AH Q: pilot flow under minus is negative
+[ok] AH Q: positive pilot flow at most .0049
+[ok] public pilot flow under plus at r=.8: computed 49/10000 ; text 49/10000
+[ok] A: comparator earns one at eps=1/10 on 001/111: computed 1 ; text 1
+[ok] A: lower bound > R(0) at eps=1/10
+[ok] A: comparator earns one at eps=1/2 on 001/111: computed 1 ; text 1
+[ok] A: lower bound > R(0) at eps=1/2
+[ok] A: comparator earns one at eps=1 on 001/111: computed 1 ; text 1
+[ok] A: lower bound > R(0) at eps=1
+[ok] H: comparator earns one at eps=1/10 on 001/111: computed 1 ; text 1
+[ok] H: lower bound > R(0) at eps=1/10
+[ok] H: comparator earns one at eps=1/2 on 001/111: computed 1 ; text 1
+[ok] H: lower bound > R(0) at eps=1/2
+[ok] H: comparator earns one at eps=1 on 001/111: computed 1 ; text 1
+[ok] H: lower bound > R(0) at eps=1
+[ok] AH: comparator earns one at eps=1/10 on 001/111: computed 1 ; text 1
+[ok] AH: lower bound > R(0) at eps=1/10
+[ok] AH: comparator earns one at eps=1/2 on 001/111: computed 1 ; text 1
+[ok] AH: lower bound > R(0) at eps=1/2
+[ok] AH: comparator earns one at eps=1 on 001/111: computed 1 ; text 1
+[ok] AH: lower bound > R(0) at eps=1
+[ok] A: J001 <= -J000 for both plans
+[ok] A: J001 <= -J000 for both plans
+[ok] H: J001 <= -J000 for both plans
+[ok] H: J001 <= -J000 for both plans
+[ok] AH: J001 <= -J000 for both plans
+[ok] AH: J001 <= -J000 for both plans
+[ok] A: return independent of z2
+[ok] A: (h0,h1,b0,b1): computed (Fraction(-1, 100), Fraction(0, 1), Fraction(-3, 25), Fraction(3, 25)) ; text (Fraction(-1, 100), Fraction(0, 1), Fraction(-3, 25), Fraction(3, 25))
+A: d_j = 11/24
+[ok] A: d_j from h0 + b1 s = 0: computed 11/24 ; text 11/24
+[ok] A: 4 b1 + 2 h1 < 1.492 and c > 0 on [0,d_j)
+[ok] H: return independent of z2
+[ok] H: (h0,h1,b0,b1): computed (Fraction(-91, 20000), Fraction(189, 20000), Fraction(-9762, 15625), Fraction(11007, 62500)) ; text (Fraction(-91, 20000), Fraction(189, 20000), Fraction(-9762, 15625), Fraction(11007, 62500))
+H: d_j = 85781/176112
+[ok] H: d_j from h0 + b1 s = 0: computed 85781/176112 ; text 85781/176112
+[ok] H: 4 b1 + 2 h1 < 1.492 and c > 0 on [0,d_j)
+[ok] A: max comparator over 16 opposite-terminal pairs: computed 15773507/62500000 ; text 15773507/62500000
+[ok] A: 1 - 2(1 - max) <= 1 - 1.492
+[ok] H: max comparator over 16 opposite-terminal pairs: computed 1576120133/6250000000 ; text 1576120133/6250000000
+[ok] H: 1 - 2(1 - max) <= 1 - 1.492
+[ok] AH: max comparator over 16 opposite-terminal pairs: computed 791889121/3125000000 ; text 791889121/3125000000
+[ok] AH: 1 - 2(1 - max) <= 1 - 1.492
+[ok] A at d_j: first action stop: computed 0.000000000000 ; text 0.000000000000
+[ok] A at d_j: stop exactly zero: computed 0 ; text 0
+[ok] A at d_j: first action Da: computed 0.000000000000 ; text 0.000000000000
+[ok] A at d_j: Da exactly zero: computed 0 ; text 0
+[ok] A at d_j: first action L: computed -0.030800000000 ; text -0.030800000000
+[ok] A at d_j: first action P: computed -0.002953040000 ; text -0.002953000000
+[ok] A at d_j: optimum is zero: computed 0 ; text 0
+[ok] H at d_j: first action stop: computed 0.000000000000 ; text 0.000000000000
+[ok] H at d_j: stop exactly zero: computed 0 ; text 0
+[ok] H at d_j: first action Da: computed -0.006899700191 ; text -0.006900000000
+[ok] H at d_j: first action L: computed -0.044047424366 ; text -0.044047000000
+[ok] H at d_j: first action Q: computed 0.000000000000 ; text 0.000000000000
+[ok] H at d_j: Q exactly zero: computed 0 ; text 0
+[ok] H at d_j: optimum is zero: computed 0 ; text 0
+[ok] AH at d_j: first action stop: computed 0.000000000000 ; text 0.000000000000
+[ok] AH at d_j: stop exactly zero: computed 0 ; text 0
+[ok] AH at d_j: first action Da: computed -0.006899700191 ; text -0.006900000000
+[ok] AH at d_j: first action L: computed -0.044047424366 ; text -0.044047000000
+[ok] AH at d_j: first action P: computed -0.017819796402 ; text -0.017820000000
+[ok] AH at d_j: first action Q: computed 0.000000000000 ; text 0.000000000000
+[ok] AH at d_j: Q exactly zero: computed 0 ; text 0
+[ok] AH at d_j: optimum is zero: computed 0 ; text 0
+[ok] stated public-pilot plan at equal prior, r=42/53, equals P(r): computed 3367663547/13250000000 ; text 3367663547/13250000000
+[ok] stated public-pilot plan at equal prior, r=4/5, equals P(r): computed 1576120133/6250000000 ; text 1576120133/6250000000
+[ok] stated public-pilot plan at equal prior, r=13/16, equals P(r): computed 4977862263/20000000000 ; text 4977862263/20000000000
+153 checks
+RESULT: PASS

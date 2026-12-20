@@ -1,0 +1,25 @@
+PASS nu: joint kinks equal the printed left endpoints
+PASS nu: active line counts (A,H,AH) = (10, 5, 10)
+PASS nu: 23 merged nodes
+PASS nu: strict gain exactly below 2455269/3200759 (gain is affine between nodes)
+PASS nu: maximum gain 320266011/2152187500 at 2329/6887
+PASS nu: optimal openings and ties at the switch points
+PASS nu: Figure 7 polyline nodes and gains (23 points)
+PASS gamma: joint kinks equal the printed left endpoints
+PASS gamma: active line counts (A,H,AH) = (3, 2, 5)
+PASS gamma: 10 merged nodes
+PASS gamma: strict gain exactly below 223991/239616 (gain is affine between nodes)
+PASS gamma: maximum gain 1987291/10937500 at 13/112
+PASS gamma: optimal openings and ties at the switch points
+PASS gamma: Figure 7 polyline nodes and gains (10 points)
+PASS rho: joint kinks equal the printed left endpoints
+PASS rho: active line counts (A,H,AH) = (1, 2, 4)
+PASS rho: 7 merged nodes
+PASS rho: strict gain exactly above 625275/2859142 (gain is affine between nodes)
+PASS rho: maximum gain 421609/2500000 at 49/64
+PASS rho: optimal openings and ties at the switch points
+PASS rho: Figure 7 polyline nodes and gains (7 points)
+PASS gamma: zero label after noncontact stops at 2/17, after refusal at 13/23; screen dropped after refusal, then after noncontact
+PASS rho in (.2187,.3685): screen first, call only after label 0
+PASS rho: zero label after noncontact leads to R below 20/29 and to O above
+RESULT: PASS

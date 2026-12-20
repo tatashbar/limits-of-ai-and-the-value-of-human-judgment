@@ -1,0 +1,13 @@
+PASS eta=0 A: game value 0.767357171 = printed 0.767357171; lower bound 0.767357171; cubic slack -1.8e-15 >= 0; floor -0.329598282 (printed -0.329598282)
+PASS eta=0 H: game value 0.749903069 = printed 0.749903069; lower bound 0.749903069; cubic slack 0.0e+00 >= 0; floor -0.337189853 (printed -0.337189853)
+PASS eta=0 AH: game value 0.746804357 = printed 0.746804357; lower bound 0.746804357; cubic slack 0.0e+00 >= 0; floor -0.367403479 (printed -0.367403479)
+PASS eta=1/20 A: game value 0.796671558 = printed 0.796671558; lower bound 0.796671558; cubic slack -3.3e-16 >= 0; floor -0.331048922 (printed -0.331048922)
+PASS eta=1/20 H: game value 0.779922626 = printed 0.779922626; lower bound 0.779922626; cubic slack -2.2e-16 >= 0; floor -0.338411466 (printed -0.338411466)
+PASS eta=1/20 AH: game value 0.777992950 = printed 0.777992950; lower bound 0.777992950; cubic slack -1.4e-13 >= 0; floor -0.359785092 (printed -0.359785092)
+PASS eta=1/4 A: game value 0.881227989 = printed 0.881227989; lower bound 0.881227989; cubic slack -2.2e-16 >= 0; floor -0.123451186 (printed -0.123451187)
+PASS eta=1/4 H: game value 0.861739688 = printed 0.861739688; lower bound 0.861739688; cubic slack -1.1e-16 >= 0; floor -0.141330645 (printed -0.141330645)
+PASS eta=1/4 AH: game value 0.861739688 = printed 0.861739688; lower bound 0.861739688; cubic slack -2.2e-16 >= 0; floor -0.141330645 (printed -0.141330645)
+PASS eta=1/2 A: game value 0.888367565 = printed 0.888367565; lower bound 0.888367565; cubic slack -2.2e-16 >= 0; floor -0.011447288 (printed -0.011447288)
+PASS eta=1/2 H: game value 0.888367565 = printed 0.888367565; lower bound 0.888367565; cubic slack -2.2e-16 >= 0; floor -0.011447288 (printed -0.011447288)
+PASS eta=1/2 AH: game value 0.888367565 = printed 0.888367565; lower bound 0.888367565; cubic slack -2.2e-16 >= 0; floor -0.011447288 (printed -0.011447288)
+RESULT: PASS

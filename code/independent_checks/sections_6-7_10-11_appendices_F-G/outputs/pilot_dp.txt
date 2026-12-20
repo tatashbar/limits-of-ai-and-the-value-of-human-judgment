@@ -1,0 +1,146 @@
+== Plain menu (A), base parameters ==
+  [agree] first action stop: printed 0 | computed 0 = 0.000000000000
+  [agree] first action audit: printed .219608160 | computed 1372551/6250000 = 0.219608160000
+  [agree] first action diagnostic: printed .2156456928 | computed 67389279/312500000 = 0.215645692800
+  [agree] first action pilot: printed .252376112 | computed 15773507/62500000 = 0.252376112000
+   pilot-first world returns (-0.019615360000, 0.524367584000)
+  [agree] one-date pilot: printed .227716 | computed 56929/250000 = 0.227716000000
+  [agree] K_-(M): printed .35 | computed 7/20 = 0.350000000000
+  [agree] K_+(M): printed .08 | computed 2/25 = 0.080000000000
+  [agree] K_-(N): printed .25 | computed 1/4 = 0.250000000000
+  [agree] K_+(N): printed .22 | computed 11/50 = 0.220000000000
+  [agree] K_-(X): printed .10 | computed 1/10 = 0.100000000000
+  [agree] K_+(X): printed .175 | computed 7/40 = 0.175000000000
+  [agree] K_-(G): printed .099 | computed 99/1000 = 0.099000000000
+  [agree] K_+(G): printed .195 | computed 39/200 = 0.195000000000
+  [agree] K_-(B): printed .0105 | computed 21/2000 = 0.010500000000
+  [agree] K_+(B): printed .0075 | computed 3/400 = 0.007500000000
+  [agree] K_-(U): printed .1905 | computed 381/2000 = 0.190500000000
+  [agree] K_+(U): printed .3225 | computed 129/400 = 0.322500000000
+  [agree] r_P minus: printed -.0515 | computed -103/2000 = -0.051500000000
+  [agree] r_P plus: printed .0025 | computed 1/400 = 0.002500000000
+  [agree] due law g minus: printed 66/127 | computed 66/127 = 0.519685039370
+  [agree] due law g plus: printed 26/43 | computed 26/43 = 0.604651162791
+  [agree] due law b minus: printed 7/127 | computed 7/127 = 0.055118110236
+  [agree] due law b plus: printed 1/43 | computed 1/43 = 0.023255813953
+  [agree] due law u minus: printed 54/127 | computed 54/127 = 0.425196850394
+  [agree] due law u plus: printed 16/43 | computed 16/43 = 0.372093023256
+== sec:opt table (after a plain pilot at pi=1/2) ==
+  [agree] M posterior: printed 8/43 | computed 8/43 = 0.186046511628
+  [agree] M k': printed .864 | computed 108/125 = 0.864000000000
+  [agree] M stop: printed .54251 | computed 2916/5375 = 0.542511627907
+  [agree] M audit: printed .51081 | computed 274561/537500 = 0.510811162791
+  [agree] M diagnostic: printed .47081 | computed 253061/537500 = 0.470811162791
+     best at M: ('F',) value 0.542511627907
+  [agree] N posterior: printed 22/47 | computed 22/47 = 0.468085106383
+  [agree] N k': printed .768 | computed 96/125 = 0.768000000000
+  [agree] N stop: printed .04902 | computed 288/5875 = 0.049021276596
+  [agree] N audit: printed .08804 | computed 2069/23500 = 0.088042553191
+  [agree] N diagnostic: printed .12695 | computed 39671/312500 = 0.126947200000
+     best at N: ('L',) value 0.126947200000
+  [agree] X posterior: printed 7/11 | computed 7/11 = 0.636363636364
+  [agree] X k': printed .624 | computed 78/125 = 0.624000000000
+  [agree] X stop: printed .17018 | computed 234/1375 = 0.170181818182
+  [agree] X audit: printed .15337 | computed 21089/137500 = 0.153374545455
+  [agree] X diagnostic: printed .11337 | computed 15589/137500 = 0.113374545455
+     best at X: ('R',) value 0.170181818182
+  [agree] G posterior: printed 65/98 | computed 65/98 = 0.663265306122
+  [agree] G k': printed .960 | computed 24/25 = 0.960000000000
+  [agree] G stop: printed .31347 | computed 384/1225 = 0.313469387755
+  [agree] G audit: printed .29093 | computed 35639/122500 = 0.290930612245
+  [agree] G diagnostic: printed .25093 | computed 30739/122500 = 0.250930612245
+     best at G: ('R',) value 0.313469387755
+  [agree] B posterior: printed 5/12 | computed 5/12 = 0.416666666667
+  [agree] B k': printed .480 | computed 12/25 = 0.480000000000
+  [agree] B stop: printed .08000 | computed 2/25 = 0.080000000000
+  [agree] B audit: printed .06680 | computed 167/2500 = 0.066800000000
+  [agree] B diagnostic: printed .06059 | computed 3787/62500 = 0.060592000000
+     best at B: ('F',) value 0.080000000000
+  [agree] U posterior: printed 215/342 | computed 215/342 = 0.628654970760
+  [agree] U k': printed .816 | computed 102/125 = 0.816000000000
+  [agree] U stop: printed .20996 | computed 1496/7125 = 0.209964912281
+  [agree] U audit: printed .22471 | computed 53369/237500 = 0.224711578947
+  [agree] U diagnostic: printed .20001 | computed 1187541/5937500 = 0.200006905263
+     best at U: ('W',) value 0.234711578947
+  [agree] U wait: printed .23471 | computed 13936/59375 = 0.234711578947
+  [agree] waiting threshold D': printed 748/871 | computed 748/871 = 0.858783008037
+  [agree] conditional gain of waiting: printed 232/9375 | computed 232/9375 = 0.024746666667
+  [agree] contribution of waiting: printed .00634752 | computed 4959/781250 = 0.006347520000
+  [agree] due posterior g: printed 65/98 | computed 65/98 = 0.663265306122
+  [agree] due posterior b: printed 5/12 | computed 5/12 = 0.416666666667
+  [agree] due posterior u: printed 40/67 | computed 40/67 = 0.597014925373
+  [agree] diagnostic after N contribution: printed .018312592 | computed 1144537/62500000 = 0.018312592000
+  [agree] sum .227716+.00634752+.018312592: printed .252376112 | computed 15773507/62500000 = 0.252376112000
+== sec:cert envelope ==
+  [agree] B_-: printed 1 | computed 1 = 1.000000000000
+  [agree] B_+: printed 1 | computed 1 = 1.000000000000
+  [agree] row 0 J_- (prior 0.171837): printed 1 | computed 1 = 1.000000000000
+  [agree] row 0 J_+: printed -1 | computed -1 = -1.000000000000
+  [agree] row 0 first action F (DP: ('F',))
+  [agree] row 1 J_- (prior 0.377110): printed .5936841696 | computed 185526303/312500000 = 0.593684169600
+  [agree] row 1 J_+: printed -.224047824 | computed -14002989/62500000 = -0.224047824000
+  [agree] row 1 first action L (DP: ('L',))
+  [agree] row 2 J_- (prior 0.436175): printed .4536009696 | computed 141750303/312500000 = 0.453600969600
+  [agree] row 2 J_+: printed -.02291784 | computed -286473/12500000 = -0.022917840000
+  [agree] row 2 first action L (DP: ('L',))
+  [agree] row 3 J_- (prior 0.462765): printed .4499237856 | computed 140601183/312500000 = 0.449923785600
+  [agree] row 3 J_+: printed -.0186324 | computed -46581/2500000 = -0.018632400000
+  [agree] row 3 first action L (DP: ('L',))
+  [agree] row 4 J_- (prior 0.492188): printed -.01961536 | computed -30649/1562500 = -0.019615360000
+  [agree] row 4 J_+: printed .524367584 | computed 16386487/31250000 = 0.524367584000
+  [agree] row 4 first action P (DP: ('P', 'plain'))
+  [agree] row 5 J_- (prior 0.551992): printed -.024019144 | computed -3002393/125000000 = -0.024019144000
+  [agree] row 5 J_+: printed .528422024 | computed 66052753/125000000 = 0.528422024000
+  [agree] row 5 first action P (DP: ('P', 'plain'))
+  [agree] row 6 J_- (prior 0.598350): printed -.033695944 | computed -4211993/125000000 = -0.033695944000
+  [agree] row 6 J_+: printed .535334024 | computed 66916753/125000000 = 0.535334024000
+  [agree] row 6 first action P (DP: ('P', 'plain'))
+  [agree] row 7 J_- (prior 0.628400): printed -.257432744 | computed -32179093/125000000 = -0.257432744000
+  [agree] row 7 J_+: printed .67636564 | computed 16909141/25000000 = 0.676365640000
+  [agree] row 7 first action P (DP: ('P', 'plain'))
+  [agree] row 8 J_- (prior 0.670168): printed -.26310896 | computed -1644431/6250000 = -0.263108960000
+  [agree] row 8 J_+: printed .6795112 | computed 849389/1250000 = 0.679511200000
+  [agree] row 8 first action P (DP: ('P', 'plain'))
+  [agree] row 9 J_- (prior 0.848451): printed -1 | computed -1 = -1.000000000000
+  [agree] row 9 J_+: printed 1 | computed 1 = 1.000000000000
+  [agree] row 9 first action R (DP: ('R',))
+  [agree] V(endpoint 126973697/369458752) equals both adjacent lines V=0.312650214333 left=0.312650214333 right=0.312650214333
+  [agree] V(endpoint 475/1157) equals both adjacent lines V=0.257968787612 left=0.257968787612 right=0.257968787612
+  [agree] V(endpoint 133/288) equals both adjacent lines V=0.233541936000 left=0.233541936000 right=0.233541936000
+  [agree] V(endpoint 146730983/316418478) equals both adjacent lines V=0.232642828627 left=0.232642828627 right=0.232642828627
+  [agree] V(endpoint 183491/352426) equals both adjacent lines V=0.263609981994 left=0.263609981994 right=0.263609981994
+  [agree] V(endpoint 7/12) equals both adjacent lines V=0.298238204000 left=0.298238204000 right=0.298238204000
+  [agree] V(endpoint 6991775/11399013) equals both adjacent lines V=0.315328090319 left=0.315328090319 right=0.315328090319
+  [agree] V(endpoint 236509/367574) equals both adjacent lines V=0.343403337990 left=0.343403337990 right=0.343403337990
+  [agree] V(endpoint 4605569/6608624) equals both adjacent lines V=0.393805730209 left=0.393805730209 right=0.393805730209
+  [agree] V(0) equals first line 1.000000000000
+  [agree] V(1) equals last line 1.000000000000
+  [agree] regret 1-V(pi*): printed 2529229044252793/3296025812500000 | computed 2529229044252793/3296025812500000 = 0.767357171373
+  [agree] regret decimal: printed .767357171 | computed 2529229044252793/3296025812500000 = 0.767357171373
+  [agree] attaining lottery weight on L plan: printed 28332445/52736413 | computed 28332445/52736413 = 0.537246342484
+  [agree] mixture J_-: printed .232642829 | computed 766796768247207/3296025812500000 = 0.232642828627
+  [agree] mixture J_+: printed .232642829 | computed 766796768247207/3296025812500000 = 0.232642828627
+== Review procedures (sec:gate), r=.8, pilot first at pi=1/2 ==
+  [agree] public pilot first: printed .25217922128 | computed 1576120133/6250000000 = 0.252179221280
+     world returns (0.219548400000, 0.284810042560)
+  [agree] private pilot first: printed .26966639712 | computed 842707491/3125000000 = 0.269666397120
+     world returns (0.082734978240, 0.456597816000)
+  [agree] binding pilot first: printed .14679791248 | computed 917486953/6250000000 = 0.146797912480
+     world returns (0.129627958400, 0.163967866560)
+  [agree] sponsor pilot first: printed .06891449600 | computed 1076789/15625000 = 0.068914496000
+     world returns (0.068914496000, 0.068914496000)
+  [agree] H optimum: printed .25217922128 | computed 1576120133/6250000000 = 0.252179221280
+     H first action ('P', 'public')
+  [agree] H pilot-first public J_-: printed .2195484 | computed 548871/2500000 = 0.219548400000
+  [agree] H pilot-first public J_+: printed .28481004256 | computed 890031383/3125000000 = 0.284810042560
+  [agree] AH optimum: printed .25340451872 | computed 791889121/3125000000 = 0.253404518720
+     AH first action ('L',) returns (0.322727561600, 0.184081475840)
+  [agree] perfect public, pilot first: printed .165881792 | computed 2591903/15625000 = 0.165881792000
+  [agree] perfect public optimum (L, .1804): printed .1804 | computed 451/2500 = 0.180400000000
+  [agree] perfect private optimum: printed .29867344 | computed 1866709/6250000 = 0.298673440000
+     perfect private first action ('P', 'private')
+  [agree] sponsor-only optimum (L at .1804): printed .1804 | computed 451/2500 = 0.180400000000
+ties with different vectors logged (plain model): 16
+
+124 comparisons, 0 failures
+RESULT: PASS

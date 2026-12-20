@@ -1,0 +1,35 @@
+PASS S earns (h, h-.24)
+PASS K - S = (-U, V)
+PASS 4480000 (pR - pK)(U+V) = G
+PASS S value g = h - .24 p
+PASS unique root of G in [0,11/24] = .421572022696
+PASS d- at pK times (U+V)
+PASS d+- at pK times (U+V)
+PASS d- at pR
+PASS d+- at pR
+PASS g - immediate R at pK
+PASS g - immediate F at pK
+PASS g - immediate O at pK
+PASS g - immediate R at pR
+PASS g - immediate F at pR
+PASS g - immediate O at pR
+PASS sign conditions on [0, root]
+PASS sign conditions on [root, 11/24]
+PASS lambda=0: mixture equalizes at g; regret 1-g = 0.888367565
+PASS lambda=1/10: mixture equalizes at g; regret 1-g = 0.912987459
+PASS lambda=2/5: mixture equalizes at g; regret 1-g = 0.986814673
+PASS lambda=9/20: mixture equalizes at g; regret 1-g = 0.998214286
+PASS table regret at lambda=0
+PASS table regret at lambda=1/10
+PASS table regret at lambda=2/5
+PASS table regret at lambda=9/20
+PASS g = 0 at e = 11/24 (pR = 1/2)
+PASS floor at lambda=0: -0.011447288 vs printed -0.011447288
+PASS lambda=0: J1 nondecreasing, J-1 nonincreasing, both .30-Lipschitz, sum >= -.04
+PASS floor at lambda=1/10: -0.012753344 vs printed -0.012753344
+PASS lambda=1/10: J1 nondecreasing, J-1 nonincreasing, both .30-Lipschitz, sum >= -.04
+PASS floor at lambda=2/5: -0.031269528 vs printed -0.031269528
+PASS lambda=2/5: J1 nondecreasing, J-1 nonincreasing, both .30-Lipschitz, sum >= -.04
+PASS floor at lambda=9/20: -0.030625000 vs printed -0.030625000
+PASS lambda=9/20: J1 nondecreasing, J-1 nonincreasing, both .30-Lipschitz, sum >= -.04
+RESULT: PASS

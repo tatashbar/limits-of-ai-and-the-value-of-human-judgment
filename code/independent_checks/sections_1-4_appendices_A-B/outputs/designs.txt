@@ -1,0 +1,16 @@
+ok   printed readings: got (Fraction(2, 5), Fraction(33, 100), Fraction(3, 25), Fraction(31, 50), Fraction(1, 2), Fraction(19, 100), Fraction(3, 10)) want (Fraction(2, 5), Fraction(33, 100), Fraction(3, 25), Fraction(31, 50), Fraction(1, 2), Fraction(19, 100), Fraction(3, 10))
+ok   population W: got 3/10 want 3/10
+ok   stated population satisfies every inequality strictly (dimension four)
+ok   intervals for all 128 subsets computed by exact vertex enumeration
+ok   left column: minimal certifying bundles, fees and intervals: got [(3, 'AX', Fraction(1, 50), Fraction(2, 5)), (3, 'R', Fraction(7, 100), Fraction(23, 50)), (4, 'J', Fraction(1, 50), Fraction(11, 25)), (5, 'BQ', Fraction(11, 100), Fraction(23, 50)), (5, 'QX', Fraction(1, 25), Fraction(11, 25)), (8, 'T', Fraction(3, 10), Fraction(3, 10))] want [(3, 'AX', Fraction(1, 50), Fraction(2, 5)), (3, 'R', Fraction(7, 100), Fraction(23, 50)), (4, 'J', Fraction(1, 50), Fraction(11, 25)), (5, 'BQ', Fraction(11, 100), Fraction(23, 50)), (5, 'QX', Fraction(1, 25), Fraction(11, 25)), (8, 'T', Fraction(3, 10), Fraction(3, 10))]
+ok   right column: minimal sufficient bundles and fees: got [(6, 'ARX'), (7, 'JR'), (8, 'ABQX'), (8, 'T'), (9, 'BJQ')] want [(6, 'ARX'), (7, 'JR'), (8, 'ABQX'), (8, 'T'), (9, 'BJQ')]
+ok   maximal non-certifying subsets: got ['AB', 'AQ', 'BX'] want ['AB', 'AQ', 'BX']
+ok   witness for AB: in P, same readings, W<0: got (True, True, True) want (True, True, True)
+ok   witness for AB attains the minimum: got -7/100 want -7/100
+ok   witness for AQ: in P, same readings, W<0: got (True, True, True) want (True, True, True)
+ok   witness for AQ attains the minimum: got -1/25 want -1/25
+ok   witness for BX: in P, same readings, W<0: got (True, True, True) want (True, True, True)
+ok   witness for BX attains the minimum: got -1/25 want -1/25
+ok   XQ example: got 1/25 want 1/25
+ok   fee remark: R certifies .04, AX permits -.01: got (Fraction(1, 25), Fraction(-1, 100)) want (Fraction(1, 25), Fraction(-1, 100))
+RESULT: PASS

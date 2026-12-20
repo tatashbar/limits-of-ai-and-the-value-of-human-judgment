@@ -1,0 +1,131 @@
+world 0 posteriors 3/4 5/8
+world 1 posteriors 5/6 1/2
+[ok] posteriors on approval signal: computed (Fraction(3, 4), Fraction(5, 6)) ; text (Fraction(3, 4), Fraction(5, 6))
+[ok] posteriors on refusal signal: computed (Fraction(5, 8), Fraction(1, 2)) ; text (Fraction(5, 8), Fraction(1, 2))
+[ok] official follows signal strictly
+[ok] registry docket net values: computed (Fraction(-1, 20), Fraction(1, 20)) ; text (Fraction(-1, 20), Fraction(1, 20))
+[ok] printed expression: computed (Fraction(-1, 20), Fraction(1, 20)) ; text (Fraction(-1, 20), Fraction(1, 20))
+[ok] assisted: posterior on negative check: computed (Fraction(3, 17), Fraction(5, 19)) ; text (Fraction(3, 17), Fraction(5, 19))
+[ok] assisted: approval probability: computed (Fraction(3, 20), Fraction(1, 20)) ; text (Fraction(3, 20), Fraction(1, 20))
+[ok] assisted docket net values: computed (Fraction(1, 20), Fraction(-1, 20)) ; text (Fraction(1, 20), Fraction(-1, 20))
+[ok] vote rule thresholds at sigma=0 (approve, amend, refuse at .75,.45): computed ('A', 'M', 'M', 'N') ; text ('A', 'M', 'M', 'N')
+[ok] r_P: computed (Fraction(-103, 2000), Fraction(1, 400)) ; text (Fraction(-103, 2000), Fraction(1, 400))
+[ok] K(M): computed (Fraction(7, 20), Fraction(2, 25)) ; text (Fraction(7, 20), Fraction(2, 25))
+[ok] K(N): computed (Fraction(1, 4), Fraction(11, 50)) ; text (Fraction(1, 4), Fraction(11, 50))
+[ok] K(X): computed (Fraction(1, 10), Fraction(7, 40)) ; text (Fraction(1, 10), Fraction(7, 40))
+[ok] K(G): computed (Fraction(99, 1000), Fraction(39, 200)) ; text (Fraction(99, 1000), Fraction(39, 200))
+[ok] K(B): computed (Fraction(21, 2000), Fraction(3, 400)) ; text (Fraction(21, 2000), Fraction(3, 400))
+[ok] K(U): computed (Fraction(381, 2000), Fraction(129, 400)) ; text (Fraction(381, 2000), Fraction(129, 400))
+[ok] due g': computed ((Fraction(66, 127), Fraction(26, 43)), Fraction(20, 17)) ; text ((Fraction(66, 127), Fraction(26, 43)), Fraction(20, 17))
+[ok] due b': computed ((Fraction(7, 127), Fraction(1, 43)), Fraction(10, 17)) ; text ((Fraction(7, 127), Fraction(1, 43)), Fraction(10, 17))
+[ok] due u': computed ((Fraction(54, 127), Fraction(16, 43)), Fraction(1, 1)) ; text ((Fraction(54, 127), Fraction(16, 43)), Fraction(1, 1))
+[ok] paid table welfare: computed (Fraction(1, 2), Fraction(53, 100), Fraction(107, 200), Fraction(1067, 2000)) ; text (Fraction(1, 2), Fraction(53, 100), Fraction(107, 200), Fraction(1067, 2000))
+[ok] paid table accuracy: computed (Fraction(1, 2), Fraction(3, 4), Fraction(7, 8), Fraction(15, 16)) ; text (Fraction(1, 2), Fraction(3, 4), Fraction(7, 8), Fraction(15, 16))
+[ok] V(k+1)-V(k) formula k=0: computed 3/100 ; text 3/100
+[ok] V(k+1)-V(k) formula k=1: computed 1/200 ; text 1/200
+[ok] V(k+1)-V(k) formula k=2: computed -3/2000 ; text -3/2000
+[ok] V(k+1)-V(k) formula k=3: computed -47/20000 ; text -47/20000
+[ok] V(k+1)-V(k) formula k=4: computed -363/200000 ; text -363/200000
+[ok] V(k+1)-V(k) formula k=5: computed -2327/2000000 ; text -2327/2000000
+[ok] bracket .10(.8)^k-.07 at k=1,2: computed (Fraction(1, 100), Fraction(-3, 500)) ; text (Fraction(1, 100), Fraction(-3, 500))
+[ok] first action Audit: computed 1372551/6250000 ; text 1372551/6250000
+[ok] first action Diagnostic: computed 67389279/312500000 ; text 67389279/312500000
+[ok] first action Pilot: computed 15773507/62500000 ; text 15773507/62500000
+[ok] optimum at 1/2 = a: computed 15773507/62500000 ; text 15773507/62500000
+[ok] M: posterior: computed 8/43 ; text 8/43
+[ok] M: k': computed 108/125 ; text 108/125
+[ok] M: stop: computed 0.542511627907 ; text 0.542510000000
+[ok] M: audit: computed 0.510811162791 ; text 0.510810000000
+[ok] M: diagnostic: computed 0.470811162791 ; text 0.470810000000
+[ok] M: best choice F
+[ok] N: posterior: computed 22/47 ; text 22/47
+[ok] N: k': computed 96/125 ; text 96/125
+[ok] N: stop: computed 0.049021276596 ; text 0.049020000000
+[ok] N: audit: computed 0.088042553191 ; text 0.088040000000
+[ok] N: diagnostic: computed 0.126947200000 ; text 0.126950000000
+[ok] N: best choice L
+[ok] X: posterior: computed 7/11 ; text 7/11
+[ok] X: k': computed 78/125 ; text 78/125
+[ok] X: stop: computed 0.170181818182 ; text 0.170180000000
+[ok] X: audit: computed 0.153374545455 ; text 0.153370000000
+[ok] X: diagnostic: computed 0.113374545455 ; text 0.113370000000
+[ok] X: best choice R
+[ok] G: posterior: computed 65/98 ; text 65/98
+[ok] G: k': computed 24/25 ; text 24/25
+[ok] G: stop: computed 0.313469387755 ; text 0.313470000000
+[ok] G: audit: computed 0.290930612245 ; text 0.290930000000
+[ok] G: diagnostic: computed 0.250930612245 ; text 0.250930000000
+[ok] G: best choice R
+[ok] B: posterior: computed 5/12 ; text 5/12
+[ok] B: k': computed 12/25 ; text 12/25
+[ok] B: stop: computed 0.080000000000 ; text 0.080000000000
+[ok] B: audit: computed 0.066800000000 ; text 0.066800000000
+[ok] B: diagnostic: computed 0.060592000000 ; text 0.060590000000
+[ok] B: best choice F
+[ok] U: posterior: computed 215/342 ; text 215/342
+[ok] U: k': computed 102/125 ; text 102/125
+[ok] U: stop: computed 0.209964912281 ; text 0.209960000000
+[ok] U: audit: computed 0.224711578947 ; text 0.224710000000
+[ok] U: diagnostic: computed 0.200006905263 ; text 0.200010000000
+[ok] U: wait value: computed 0.234711578947 ; text 0.234710000000
+[ok] U: waiting is best
+[ok] due posteriors at U (b,g,u order sorted): computed [Fraction(5, 12), Fraction(40, 67), Fraction(65, 98)] ; text [Fraction(5, 12), Fraction(40, 67), Fraction(65, 98)]
+[ok] waiting threshold D': computed 748/871 ; text 748/871
+[ok] conditional gain of waiting at .96: computed 232/9375 ; text 232/9375
+[ok] contribution of waiting: computed 4959/781250 ; text 4959/781250
+[ok] contribution of the diagnostic after N: computed 1144537/62500000 ; text 1144537/62500000
+[ok] single-date pilot value: computed 56929/250000 ; text 56929/250000
+[ok] sum: computed 15773507/62500000 ; text 15773507/62500000
+envelope breakpoints: ['126973697/369458752', '475/1157', '133/288', '146730983/316418478', '183491/352426', '7/12', '6991775/11399013', '236509/367574', '4605569/6608624']
+envelope lines:
+   F 1.0000000000 -1.0000000000
+   L 0.5936841696 -0.2240478240
+   L 0.4536009696 -0.0229178400
+   L 0.4499237856 -0.0186324000
+   P -0.0196153600 0.5243675840
+   P -0.0240191440 0.5284220240
+   P -0.0336959440 0.5353340240
+   P -0.2574327440 0.6763656400
+   P -0.2631089600 0.6795112000
+   R -1.0000000000 1.0000000000
+[ok] number of envelope lines: computed 10 ; text 10
+[ok] row 0 left endpoint: computed 0 ; text 0
+[ok] row 0 start: computed F ; text F
+[ok] row 0 J: computed (Fraction(1, 1), Fraction(-1, 1)) ; text (Fraction(1, 1), Fraction(-1, 1))
+[ok] row 1 left endpoint: computed 126973697/369458752 ; text 126973697/369458752
+[ok] row 1 start: computed L ; text L
+[ok] row 1 J: computed (Fraction(185526303, 312500000), Fraction(-14002989, 62500000)) ; text (Fraction(185526303, 312500000), Fraction(-14002989, 62500000))
+[ok] row 2 left endpoint: computed 475/1157 ; text 475/1157
+[ok] row 2 start: computed L ; text L
+[ok] row 2 J: computed (Fraction(141750303, 312500000), Fraction(-286473, 12500000)) ; text (Fraction(141750303, 312500000), Fraction(-286473, 12500000))
+[ok] row 3 left endpoint: computed 133/288 ; text 133/288
+[ok] row 3 start: computed L ; text L
+[ok] row 3 J: computed (Fraction(140601183, 312500000), Fraction(-46581, 2500000)) ; text (Fraction(140601183, 312500000), Fraction(-46581, 2500000))
+[ok] row 4 left endpoint: computed 146730983/316418478 ; text 146730983/316418478
+[ok] row 4 start: computed P ; text P
+[ok] row 4 J: computed (Fraction(-30649, 1562500), Fraction(16386487, 31250000)) ; text (Fraction(-30649, 1562500), Fraction(16386487, 31250000))
+[ok] row 5 left endpoint: computed 183491/352426 ; text 183491/352426
+[ok] row 5 start: computed P ; text P
+[ok] row 5 J: computed (Fraction(-3002393, 125000000), Fraction(66052753, 125000000)) ; text (Fraction(-3002393, 125000000), Fraction(66052753, 125000000))
+[ok] row 6 left endpoint: computed 7/12 ; text 7/12
+[ok] row 6 start: computed P ; text P
+[ok] row 6 J: computed (Fraction(-4211993, 125000000), Fraction(66916753, 125000000)) ; text (Fraction(-4211993, 125000000), Fraction(66916753, 125000000))
+[ok] row 7 left endpoint: computed 6991775/11399013 ; text 6991775/11399013
+[ok] row 7 start: computed P ; text P
+[ok] row 7 J: computed (Fraction(-32179093, 125000000), Fraction(16909141, 25000000)) ; text (Fraction(-32179093, 125000000), Fraction(16909141, 25000000))
+[ok] row 8 left endpoint: computed 236509/367574 ; text 236509/367574
+[ok] row 8 start: computed P ; text P
+[ok] row 8 J: computed (Fraction(-1644431, 6250000), Fraction(849389, 1250000)) ; text (Fraction(-1644431, 6250000), Fraction(849389, 1250000))
+[ok] row 9 left endpoint: computed 4605569/6608624 ; text 4605569/6608624
+[ok] row 9 start: computed R ; text R
+[ok] row 9 J: computed (Fraction(-1, 1), Fraction(1, 1)) ; text (Fraction(-1, 1), Fraction(1, 1))
+[ok] B: computed (Fraction(1, 1), Fraction(1, 1)) ; text (Fraction(1, 1), Fraction(1, 1))
+[ok] pi_*: computed 146730983/316418478 ; text 146730983/316418478
+[ok] exact regret: computed 2529229044252793/3296025812500000 ; text 2529229044252793/3296025812500000
+active at pi*: [(Fraction(140601183, 312500000), Fraction(-46581, 2500000)), (Fraction(-30649, 1562500), Fraction(16386487, 31250000))]
+[ok] weight on the left (L-start) plan: computed 28332445/52736413 ; text 28332445/52736413
+[ok] mixture equal in both worlds
+[ok] mixture value: computed 0.232642828627 ; text 0.232642829000
+[ok] 1-V(pi*): computed 2529229044252793/3296025812500000 ; text 2529229044252793/3296025812500000
+114 checks
+RESULT: PASS

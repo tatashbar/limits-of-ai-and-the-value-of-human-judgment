@@ -1,0 +1,330 @@
+{
+  "badge_exact": {
+    "max_table": {
+      "bad_delivered": 5,
+      "bad_failed": 0,
+      "bad_refused": 35,
+      "good_delivered": 35,
+      "good_failed": 20,
+      "good_refused": 5
+    },
+    "min_table": {
+      "bad_delivered": 15,
+      "bad_failed": 0,
+      "bad_refused": 14,
+      "good_delivered": 25,
+      "good_failed": 20,
+      "good_refused": 26
+    },
+    "n_tables": 1011,
+    "range": [
+      -22,
+      50
+    ]
+  },
+  "denominator": 100,
+  "ex_post": {
+    "costs": {
+      "A": 1,
+      "B": 2,
+      "J": 4,
+      "Q": 3,
+      "R": 3,
+      "T": 8,
+      "X": 2
+    },
+    "minimal": [
+      {
+        "cost": 3,
+        "deletion_witnesses": {
+          "A": {
+            "table": {
+              "bad_delivered": 15,
+              "bad_failed": 0,
+              "bad_refused": 14,
+              "good_delivered": 33,
+              "good_failed": 12,
+              "good_refused": 26
+            },
+            "welfare": -14
+          },
+          "X": {
+            "table": {
+              "bad_delivered": 15,
+              "bad_failed": 0,
+              "bad_refused": 14,
+              "good_delivered": 25,
+              "good_failed": 20,
+              "good_refused": 26
+            },
+            "welfare": -22
+          }
+        },
+        "design": [
+          "A",
+          "X"
+        ],
+        "lower": 2,
+        "min_table": {
+          "bad_delivered": 7,
+          "bad_failed": 8,
+          "bad_refused": 14,
+          "good_delivered": 33,
+          "good_failed": 12,
+          "good_refused": 26
+        },
+        "n_tables": 144
+      },
+      {
+        "cost": 3,
+        "deletion_witnesses": {
+          "R": {
+            "table": {
+              "bad_delivered": 15,
+              "bad_failed": 0,
+              "bad_refused": 14,
+              "good_delivered": 20,
+              "good_failed": 25,
+              "good_refused": 26
+            },
+            "welfare": -27
+          }
+        },
+        "design": [
+          "R"
+        ],
+        "lower": 7,
+        "min_table": {
+          "bad_delivered": 12,
+          "bad_failed": 0,
+          "bad_refused": 28,
+          "good_delivered": 20,
+          "good_failed": 28,
+          "good_refused": 12
+        },
+        "n_tables": 752
+      },
+      {
+        "cost": 4,
+        "deletion_witnesses": {
+          "J": {
+            "table": {
+              "bad_delivered": 15,
+              "bad_failed": 0,
+              "bad_refused": 14,
+              "good_delivered": 20,
+              "good_failed": 25,
+              "good_refused": 26
+            },
+            "welfare": -27
+          }
+        },
+        "design": [
+          "J"
+        ],
+        "lower": 2,
+        "min_table": {
+          "bad_delivered": 5,
+          "bad_failed": 10,
+          "bad_refused": 14,
+          "good_delivered": 29,
+          "good_failed": 16,
+          "good_refused": 26
+        },
+        "n_tables": 811
+      },
+      {
+        "cost": 5,
+        "deletion_witnesses": {
+          "B": {
+            "table": {
+              "bad_delivered": 15,
+              "bad_failed": 0,
+              "bad_refused": 23,
+              "good_delivered": 20,
+              "good_failed": 25,
+              "good_refused": 17
+            },
+            "welfare": -9
+          },
+          "Q": {
+            "table": {
+              "bad_delivered": 10,
+              "bad_failed": 0,
+              "bad_refused": 14,
+              "good_delivered": 20,
+              "good_failed": 30,
+              "good_refused": 26
+            },
+            "welfare": -17
+          }
+        },
+        "design": [
+          "Q",
+          "B"
+        ],
+        "lower": 11,
+        "min_table": {
+          "bad_delivered": 10,
+          "bad_failed": 0,
+          "bad_refused": 28,
+          "good_delivered": 20,
+          "good_failed": 30,
+          "good_refused": 12
+        },
+        "n_tables": 126
+      },
+      {
+        "cost": 5,
+        "deletion_witnesses": {
+          "Q": {
+            "table": {
+              "bad_delivered": 15,
+              "bad_failed": 0,
+              "bad_refused": 14,
+              "good_delivered": 33,
+              "good_failed": 12,
+              "good_refused": 26
+            },
+            "welfare": -14
+          },
+          "X": {
+            "table": {
+              "bad_delivered": 15,
+              "bad_failed": 0,
+              "bad_refused": 23,
+              "good_delivered": 20,
+              "good_failed": 25,
+              "good_refused": 17
+            },
+            "welfare": -9
+          }
+        },
+        "design": [
+          "X",
+          "Q"
+        ],
+        "lower": 4,
+        "min_table": {
+          "bad_delivered": 15,
+          "bad_failed": 0,
+          "bad_refused": 23,
+          "good_delivered": 33,
+          "good_failed": 12,
+          "good_refused": 17
+        },
+        "n_tables": 66
+      },
+      {
+        "cost": 8,
+        "deletion_witnesses": {
+          "T": {
+            "table": {
+              "bad_delivered": 15,
+              "bad_failed": 0,
+              "bad_refused": 14,
+              "good_delivered": 20,
+              "good_failed": 25,
+              "good_refused": 26
+            },
+            "welfare": -27
+          }
+        },
+        "design": [
+          "T"
+        ],
+        "lower": 30,
+        "min_table": {
+          "bad_delivered": 5,
+          "bad_failed": 10,
+          "bad_refused": 25,
+          "good_delivered": 35,
+          "good_failed": 10,
+          "good_refused": 15
+        },
+        "n_tables": 312
+      }
+    ],
+    "n_designs": 128,
+    "n_strictly_certifying": 120,
+    "target": {
+      "A": 40,
+      "B": 50,
+      "J": 19,
+      "Q": 62,
+      "R": 12,
+      "T": 30,
+      "X": 33
+    }
+  },
+  "main": {
+    "max_table": {
+      "bad_delivered": 5,
+      "bad_failed": 0,
+      "bad_refused": 35,
+      "good_delivered": 45,
+      "good_failed": 10,
+      "good_refused": 5
+    },
+    "min_table": {
+      "bad_delivered": 15,
+      "bad_failed": 0,
+      "bad_refused": 14,
+      "good_delivered": 20,
+      "good_failed": 25,
+      "good_refused": 26
+    },
+    "n_tables": 20776,
+    "range": [
+      -27,
+      60
+    ]
+  },
+  "paired": {
+    "max_table": {
+      "bad_delivered": 10,
+      "bad_failed": 0,
+      "bad_refused": 20,
+      "good_delivered": 30,
+      "good_failed": 20,
+      "good_refused": 20
+    },
+    "min_table": {
+      "bad_delivered": 10,
+      "bad_failed": 5,
+      "bad_refused": 15,
+      "good_delivered": 30,
+      "good_failed": 15,
+      "good_refused": 25
+    },
+    "n_tables": 6,
+    "range": [
+      -5,
+      5
+    ]
+  },
+  "scope": "100-case enumeration, monetary design costs unscaled",
+  "unscreened": {
+    "max_table": {
+      "bad_delivered": 5,
+      "bad_failed": 0,
+      "bad_refused": 35,
+      "good_delivered": 45,
+      "good_failed": 10,
+      "good_refused": 5
+    },
+    "min_table": {
+      "bad_delivered": 30,
+      "bad_failed": 10,
+      "bad_refused": 0,
+      "good_delivered": 20,
+      "good_failed": 0,
+      "good_refused": 40
+    },
+    "n_tables": 102541,
+    "range": [
+      -85,
+      60
+    ]
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "charged_intervals": {
+    "AX": [
+      "-1/100",
+      "37/100"
+    ],
+    "R": [
+      "1/25",
+      "43/100"
+    ]
+  },
+  "compelled": "-1/4",
+  "gross_mean": "1/320",
+  "mean": "9/8000",
+  "offline_imputation": "1/20",
+  "one_audit": [
+    "-83/4000",
+    "23/1000"
+  ],
+  "posterior_plus": [
+    "4/7",
+    "4/9"
+  ],
+  "prob_good_F": [
+    "3/8",
+    "1/2"
+  ],
+  "with_vote": "1/5"
+}

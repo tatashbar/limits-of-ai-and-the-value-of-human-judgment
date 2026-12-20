@@ -1,0 +1,68 @@
+[
+  {
+    "V": "1/2",
+    "accuracy": "1/2",
+    "k": 0,
+    "regret_unit_gap_if_free": "1/2"
+  },
+  {
+    "V": "53/100",
+    "accuracy": "3/4",
+    "k": 1,
+    "regret_unit_gap_if_free": "1/4"
+  },
+  {
+    "V": "107/200",
+    "accuracy": "7/8",
+    "k": 2,
+    "regret_unit_gap_if_free": "1/8"
+  },
+  {
+    "V": "1067/2000",
+    "accuracy": "15/16",
+    "k": 3,
+    "regret_unit_gap_if_free": "1/16"
+  },
+  {
+    "V": "10623/20000",
+    "accuracy": "31/32",
+    "k": 4,
+    "regret_unit_gap_if_free": "1/32"
+  },
+  {
+    "V": "105867/200000",
+    "accuracy": "63/64",
+    "k": 5,
+    "regret_unit_gap_if_free": "1/64"
+  },
+  {
+    "V": "1056343/2000000",
+    "accuracy": "127/128",
+    "k": 6,
+    "regret_unit_gap_if_free": "1/128"
+  },
+  {
+    "V": "10549747/20000000",
+    "accuracy": "255/256",
+    "k": 7,
+    "regret_unit_gap_if_free": "1/256"
+  },
+  {
+    "V": "105420863/200000000",
+    "accuracy": "511/512",
+    "k": 8,
+    "regret_unit_gap_if_free": "1/512"
+  },
+  {
+    "V": "1053792827/2000000000",
+    "accuracy": "1023/1024",
+    "k": 9,
+    "regret_unit_gap_if_free": "1/1024"
+  },
+  {
+    "V": "10535718183/20000000000",
+    "accuracy": "2047/2048",
+    "k": 10,
+    "regret_unit_gap_if_free": "1/2048"
+  }
+]

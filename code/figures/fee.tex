@@ -1,0 +1,19 @@
+\begin{tikzpicture}[x=12cm,y=4.4cm,font=\sffamily\footnotesize]
+% The horizontal range is [42/53, 13/16]. The vertical range is [0, .005].
+\pgfmathsetmacro{\xe}{0.68543232}
+\fill[pale] (0,0) rectangle (1,1);
+\fill[teal!31] (0,0)--(\xe,0)--(0,.912609)--cycle;
+\draw[teal,very thick] (0,.912609)--(\xe,0);
+\draw[ink] (0,1)--(0,0)--(1,0);
+\foreach \x/\s in {0/.79245,.37647/.80000,.68543232/.80619,1/.81250}
+ \draw[ink] (\x,0)--++(0,-.022)node[below]{\s};
+\foreach \y/\s in {0/0,.2/.001,.4/.002,.6/.003,.8/.004,1/.005}
+ \draw[ink] (0,\y)--++(-.008,0)node[left]{\s};
+\node[ink,anchor=west] at (.46,.72) {Plain pilot first};
+\node[ink,align=center] at (.17,.29) {Diagnostic, then\\choose procedure};
+\draw[rust,dashed] (.37647,0)--(.37647,.411363);
+\fill[rust] (.37647,.411363) circle[radius=2pt];
+\node[rust,above right] at (.37647,.411363) {.00205681344};
+\node[ink,right] at (0,1.09) {Additional fee per reviewed pilot};
+\node[ink] at (.5,-.21) {Accuracy of the local assessment};
+\end{tikzpicture}

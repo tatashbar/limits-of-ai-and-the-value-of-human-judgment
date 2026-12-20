@@ -1,0 +1,10 @@
+[ok] construction: totals, positivity, ratio order, both delivery pairs, exactly 2m+1 strict reversals, proof bounds (m=1..40)
+[ok] gain at q=.8: computed 3/25 ; text 3/25
+[ok] gain at 7/8: computed -1/160 ; text -1/160
+[ok] first formal root 34/39: computed 34/39 ; text 34/39
+[ok] 34/39 < 7/8
+[ok] bit likelihood ratios: computed (Fraction(7, 1), Fraction(5, 17)) ; text (Fraction(7, 1), Fraction(5, 17))
+random instances tested: 387  largest count found: 5
+[ok] no instance exceeds 2m+1 reversals (random label-dependent bits meeting both delivery pairs)
+7 checks
+RESULT: PASS
