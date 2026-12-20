@@ -11,10 +11,10 @@ The Limits of Economic Policy — Research Series, Paper VIII. The series has ei
 - Paper V: [The Predictive Limits of Nash Equilibrium: Learning, Information, and Equilibrium Selection](https://github.com/tatashbar/predictive-limits-of-nash-equilibrium), DOI 10.5281/zenodo.25400049
 - Paper VI: [The Limits of Market Stability: General Equilibrium and Optimal Price Adjustment under Information Delays](https://github.com/tatashbar/limits-of-market-stability), DOI 10.5281/zenodo.25400051
 - Paper VII: [The Limits of Mechanism Design: Communication Constraints, Payment Caps, and Welfare in Multi-Item Auctions](https://github.com/tatashbar/limits-of-mechanism-design), DOI 10.5281/zenodo.25400054
-- Paper VIII (this repository): [The Limits of AI and the Value of Human Judgment in Economic Policy](https://github.com/tatashbar/limits-of-ai-and-the-value-of-human-judgment), DOI added after the release
+- Paper VIII (this repository): [The Limits of AI and the Value of Human Judgment in Economic Policy](https://github.com/tatashbar/limits-of-ai-and-the-value-of-human-judgment), DOI 10.5281/zenodo.25435012
 
 Tohid Atashbar. Version 1.0, 19 December 2026. Not yet peer reviewed.
-DOI: (added after the release)
+DOI: https://doi.org/10.5281/zenodo.25435012 (all versions). Version 1.0: https://doi.org/10.5281/zenodo.25435013
 
 ## What this is
 
