@@ -22,7 +22,19 @@ A paper (`paper/limits_of_ai_and_the_value_of_human_judgment.pdf`, with its LaTe
 
 ## The question
 
-Accuracy and uptake are the figures usually reported for AI advice to government. The paper asks when they show that the advice improves policy, and what evidence a ministry should buy when they do not. It studies a transfer reform in which an adviser recommends a registry payment, officials vote, an agency executes and a refusal can trigger a substitute payment. All economies are synthetic and fully specified; every number is an example or a proof witness, not an estimate.
+Suppose an AI system recommends the better economic policy in 75 out of 100 cases, and governments follow its advice in 50. Has AI improved welfare? Surprisingly, these figures are consistent with both substantial gains and substantial losses: the answer depends on which recommendations are followed and on what happens after a refusal.
+
+The paper studies the limits of AI in economic policymaking and when human judgment adds value. AI can build models and simulate outcomes, but simulation cannot reveal what the records leave out. In a synthetic model where transfers replace a reduced VAT rate, an adviser recommends, officials vote, an agency executes and a refusal can trigger a substitute payment. AI and human offices differ only in procedures and prices. The paper derives sharp bounds on what records reveal and the regret-minimizing choice of pilots and tests.
+
+Several results are counterintuitive:
+
+- Greater political acceptance of recommendations can lower the value of a pilot.
+- A more accurate assessment shown to officials before they vote can worsen outcomes.
+- Combining AI and human review need not beat the better office.
+- Rewarding an adviser for political approval can lose the welfare optimum.
+- Suspending a program after complaints can stop learning.
+
+Exact examples show when to rely on AI, commission human analysis, combine both, experiment further or leave policy unchanged. Human judgment can help when field inquiry finds a cause missing from the records, not when it repeats the AI's evidence. All economies are synthetic and fully specified; every number is an example or a proof witness, not an estimate.
 
 ## Results and their status
 
