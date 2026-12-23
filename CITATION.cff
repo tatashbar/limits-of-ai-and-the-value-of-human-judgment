@@ -6,6 +6,7 @@ authors:
     given-names: "Tohid"
     orcid: "https://orcid.org/0009-0006-9907-2777"
 version: "1.1"
+doi: "10.5281/zenodo.25579562"
 identifiers:
   - type: doi
     value: "10.5281/zenodo.25435012"
