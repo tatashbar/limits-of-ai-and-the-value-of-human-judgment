@@ -1,5 +1,7 @@
 # Changes
 
+Version 1.1 (23 December 2026): the series footnote and the series paragraph list Papers IX, X and XI.
+
 ## Version 1.0 (19 December 2026)
 
 First public version of "The Limits of AI and the Value of Human Judgment in Economic Policy", Paper VIII of the research series "The Limits of Economic Policy". Not yet peer reviewed.

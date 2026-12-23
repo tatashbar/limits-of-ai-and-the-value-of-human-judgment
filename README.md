@@ -2,7 +2,7 @@
 
 **Work in progress.** This text is still being revised. The latest version is always in this repository: check here for updates.
 
-The Limits of Economic Policy — Research Series, Paper VIII. The series has eight papers, all work in progress; for the most recent version of each, check its GitHub repository:
+The Limits of Economic Policy — Research Series, Paper VIII. The series has eleven papers, all work in progress; for the most recent version of each, check its GitHub repository:
 
 - Paper I: [The Limits of Economic Reform: Political Implementability, Private Information, and Credible Compensation](https://github.com/tatashbar/limits-of-economic-reform), DOI 10.5281/zenodo.25374272
 - Paper II: [The Limits of Rational Expectations: Belief Misspecification, Equilibrium Robustness, Learning, and Welfare](https://github.com/tatashbar/limits-of-rational-expectations), DOI 10.5281/zenodo.25374124
@@ -12,13 +12,22 @@ The Limits of Economic Policy — Research Series, Paper VIII. The series has ei
 - Paper VI: [The Limits of Market Stability: General Equilibrium and Optimal Price Adjustment under Information Delays](https://github.com/tatashbar/limits-of-market-stability), DOI 10.5281/zenodo.25400051
 - Paper VII: [The Limits of Mechanism Design: Communication Constraints, Payment Caps, and Welfare in Multi-Item Auctions](https://github.com/tatashbar/limits-of-mechanism-design), DOI 10.5281/zenodo.25400054
 - Paper VIII (this repository): [The Limits of AI and the Value of Human Judgment in Economic Policy](https://github.com/tatashbar/limits-of-ai-and-the-value-of-human-judgment), DOI 10.5281/zenodo.25435012
+- Paper IX: [The Unobservable Foundations and Limits of Macroeconomic Policy: Joint Identification of Natural Interest Rates, Potential Output, Fiscal Capacity, and Optimal Stabilization](https://github.com/tatashbar/unobservable-foundations-and-limits-of-macroeconomic-policy), DOI 10.5281/zenodo.25574584
+- Paper X: [The Distributional Foundations and Limits of Macroeconomic Policy: Household Heterogeneity, Wealth–Earnings Dependence, and Optimal Monetary and Fiscal Policy](https://github.com/tatashbar/distributional-foundations-and-limits-of-macroeconomic-policy), DOI 10.5281/zenodo.25574816
+- Paper XI: [The Limits of Monetary Diagnosis: When the Gaps Are Unknown but the Policy Is Clear. Natural Interest Rates, Potential Output, and Fiscal Capacity under Debt-Service Feedback](https://github.com/tatashbar/limits-of-monetary-diagnosis), DOI 10.5281/zenodo.25577768
 
-Tohid Atashbar. Version 1.0, 19 December 2026. Not yet peer reviewed.
-DOI: https://doi.org/10.5281/zenodo.25435012 (all versions). Version 1.0: https://doi.org/10.5281/zenodo.25435013
+Tohid Atashbar. Version 1.1, 23 December 2026. Not yet peer reviewed.
+DOI: https://doi.org/10.5281/zenodo.25435012 (all versions). Version 1.1: to be added after the release
 
 ## What this is
 
 A paper (`paper/limits_of_ai_and_the_value_of_human_judgment.pdf`, with its LaTeX source `paper/limits_of_ai_and_the_value_of_human_judgment.tex`, one file with the reference list inside, and the nine figures `paper/h_fig1_profile.pdf` to `paper/h_fig9_report.pdf` that it includes; the TikZ sources of Figures 2 to 5 are in `paper/figure_sources/`), the programs that recompute the numbers of the paper and test its theorems on examples (in `code/`), and their saved outputs. `CHANGES.md` records the versions. `code/replication/` holds the programs that compute the results (41 programs run by `code/replicate.sh`, and the modules they import), with their exact saved results (JSON files); `code/independent_checks/` holds 37 independent check programs written from the text alone, with their saved outputs; `code/figure_scripts/` draws Figures 1 and 6 to 9; `code/figures/` holds TikZ files written by the programs and three hand-drawn TikZ files read as data by two checks (not used by the paper; the paper uses the black-and-grey figures in `paper/`). `code/README_code.md` describes every program.
+
+## Changes in version 1.1
+
+The series footnote and the series paragraph list Papers IX, X and XI.
+
+Version 1.0 remains available under the DOI https://doi.org/10.5281/zenodo.25435013.
 
 ## The question
 
@@ -86,6 +95,6 @@ Text, figures and saved outputs: CC BY 4.0. Programs: MIT. See `LICENSE`.
 
 ## How to cite
 
-Atashbar, T. (2026). *The Limits of AI and the Value of Human Judgment in Economic Policy.* Version 1.0, 19 December 2026. https://doi.org/10.5281/zenodo.25435012 (all versions); https://github.com/tatashbar/limits-of-ai-and-the-value-of-human-judgment. See `CITATION.cff`.
+Atashbar, T. (2026). *The Limits of AI and the Value of Human Judgment in Economic Policy.* Version 1.1, 23 December 2026. https://doi.org/10.5281/zenodo.25435012 (all versions); https://github.com/tatashbar/limits-of-ai-and-the-value-of-human-judgment. See `CITATION.cff`.
 
 > This repository is part of the **experiments** I run in [my AI Studio](https://github.com/tatashbar/Economic-Modeling-Studio) using different AI models. I choose each problem, propose an approach, and guide the work step by step. I follow the main reasoning and decide whether to accept it, reject it, or suggest an alternative. I generally review the text and code at a high level, looking more closely when needed. So if you ask me about a specific detail later, I'll probably need to revisit it to refresh my memory. Any errors are mine. The results have not yet been peer reviewed.
